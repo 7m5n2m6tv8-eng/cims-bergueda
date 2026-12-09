@@ -1,0 +1,112 @@
+# CLAUDE.md — Club Esportiu Cims del Berguedà
+
+Proyecto de **Izan Pimentel Pérez** (estudiante de TD2 de media montaña, Institut de l'Esport de Barcelona).
+Trabajo final del módulo **MEE_4 Organització i Legislació Esportiva**: crear un club deportivo (simulado/ficticio).
+
+## Enunciado (literal, en catalán)
+
+> Utilitzant com a referència el temari, i simulant una situació real o bé una de fictícia, has de crear un club esportiu incloent els següents punts:
+> 1. Introducció — a. Context històric · b. Ubicació · c. Objectius · d. Visió
+> 2. Acta fundacional
+> 3. Estatuts i normes de funcionament
+> 4. Inscripció al registre d'entitats esportives
+> 5. Pàgina web
+>
+> Posteriorment, heu de fer una gravació conjunta de la presentació i vídeo personal (no cal que sortiu, podeu utilitzar la veu en off). Cal compartir l'enllaç privat de YouTube utilitzant el compte @ieb.cat.
+
+## Reglas de trabajo
+
+- **Idioma de todo el contenido del club (web, documentos, guion): catalán.** Hablar con Izan en castellano.
+- Todo es ficticio: personas, DNI (`XXXXXXXX-X`), dirección y correo. Mantener la nota "Entitat i dades fictícies" en la web.
+- No inventar normativa. Si un dato legal no está verificado (p. ej. el importe de la tasa), escribir "taxa vigent" o dejarlo marcado como pendiente.
+- La web es **un solo `index.html` autocontenido** (HTML + CSS + JS inline, sin build). Fuentes de Google Fonts (Fraunces + Inter).
+- Cualquier cambio en acta/estatuts/normes debe hacerse **en todos los sitios**: la web (`#documents`), `docs/font/treball.html` (regenerar el PDF) y, si aplica, el PPTX. Deben decir lo mismo.
+- Commits en catalán o castellano, cortos. Publicación en GitHub Pages desde `main`, raíz (`/`). Hay un `.nojekyll`.
+
+## Datos del club (fuente de verdad)
+
+| Campo | Valor |
+| --- | --- |
+| Nombre | Club Esportiu Cims del Berguedà (CECB) |
+| Tipo | Club esportiu de **règim general**, sin ánimo de lucro |
+| Sede | Carrer del Roser, 12, 08600 Berga (local cedido por convenio con el Ajuntament) |
+| Fundación | 12 de desembre de 2026, assemblea fundacional a Berga, 19.00 h |
+| Modalidad principal | Excursionisme (senderisme i media muntanya) |
+| Secundarias | Raquetes de neu, curses de muntanya. Futura secció de barranquisme |
+| Federación | FEEC (Federació d'Entitats Excursionistes de Catalunya) |
+| Junta Directiva (mandato 4 años) | President: Izan Pimentel Pérez · Secretària: Laia Serra Vilanova (ficticia) · Tresorer: Pol Casals Riu (ficticio) |
+| Cuotas | Inscripción 20 € · adulto 40 €/año · jove (<25) 25 €/año · col·laborador lliure |
+| Ràtio | Máx. 12 personas por técnico en media montaña |
+| Zona | Serra d'Ensija, Pedraforca/Saldes, Catllaràs, Rasos de Peguera, PN Cadí-Moixeró, GR 107 |
+| Correo | info@cimsdelbergueda.cat (ficticio) |
+
+**Misió:** oferir experiències de muntanya que treguin les persones de la zona de confort, en llocs poc turístics que valen la pena, amb seguretat i la formació necessària per ser autònomes.
+**Visió:** en 5 anys, club de referència de la media muntanya al Berguedà: ~150 socis, afiliat a la FEEC, secció de raquetes i futura de barranquisme; conegut a Catalunya i Espanya per web i xarxes.
+**Valors:** seguretat, professionalitat, confiança, autonomia, respecte pel medi, bon tracte amb tothom.
+
+## Normativa verificada (usar estas referencias)
+
+- CE art. 43.3.
+- **Decret legislatiu 1/2000** (Text únic de la Llei de l'esport de Catalunya).
+- **Decret 58/2010**, de 4 de maig, de les entitats esportives de Catalunya (modificat pel **Decret 55/2012**).
+- **Decret 34/2010**, de 9 de març, del Registre d'Entitats Esportives.
+- **Llei 3/2008**, de l'exercici de les professions de l'esport (por eso las salidas las dirige un técnico).
+- Mínimo **3 personas físicas** fundadoras (por eso hay 2 fundadores ficticios).
+- Règim general: sin límite de socios, con Junta Directiva. Règim simplificat: ≤100 socios, solo president + secretari.
+- Documentos para inscribir: acta de constitució firmada por todos los fundadores, estatuts firmados, relació de la Junta Directiva, DNI de los fundadores.
+- Trámite telemático en Tràmits gencat **21441** "Inscripció al Registre d'Entitats Esportives", con certificado digital + tasa.
+- Después: NIF en Agència Tributària (model 036), cuenta bancaria, seguro de RC, afiliación FEEC, libros (socis, actes, comptabilitat).
+- Denominación: debe incluir "Club Esportiu" + elemento diferenciador; si cita un territorio, añadir nombre propio ("Cims").
+- Junta: mandato entre 4 y 8 años; sufragio libre, directo, igual, presencial y secreto; paridad. Voto de censura: lo pide el 15 % y se aprueba por 2/3.
+- Assemblea ordinària: al menos 1 vez al año, dentro de los 6 meses posteriores al cierre del ejercicio.
+
+Fuentes: guía de trámites FCTT (fctt.cat/wp-content/uploads/2026/03/guia_tramits_entitats_esportives.pdf), guía del Consell Esportiu del Baix Empordà (esports.baixemporda.cat/documents/contingut/contingut1896.pdf), apuntes del módulo MEE_4 (bloc 1).
+
+## Estructura del repo
+
+```
+cims-bergueda/
+├── index.html   # web completa del club (incluye bloque «Descàrregues» en #documents)
+├── img/         # capturas de la web (las usan el PDF, el PPTX y og:image)
+├── docs/
+│   ├── treball-cims-bergueda.pdf      # documento del trabajo (puntos 1–5 + fuentes)
+│   ├── presentacio-cims-bergueda.pptx # 8 diapositivas, guion en las notas
+│   ├── guio-video.md                  # guion voz en off, ≤5 min (~645 palabras)
+│   └── font/treball.html              # fuente del PDF (Chromium → PDF A4)
+├── README.md
+├── CLAUDE.md    # este archivo
+└── .nojekyll
+```
+
+Secciones de `index.html` (anclas): `#inici` · `#club` (història, ubicació + mapa OSM, objectius, missió, visió, valors) · `#activitats` (6 sortides temporada 2027) · `#soci` (quotes) · `#documents` (acta, estatuts, normes en `<details>`, + Junta) · `#registre` (7 passos) · `#contacte` (formulari sin backend).
+
+Paleta en `:root`: `--pine #1f3b2d`, `--pine-2 #2c5340`, `--sun #d9822b`, `--snow #f6f4ef`, `--paper #fffdf8`.
+
+## Enlaces
+
+- Repo: https://github.com/7m5n2m6tv8-eng/cims-bergueda
+- Web (GitHub Pages): https://7m5n2m6tv8-eng.github.io/cims-bergueda/
+- Documento del trabajo (puntos 1–5 + fuentes, exportable a Word/PDF): https://claude.ai/artifact/8NCixJwY4bEaqbSsrbX8Y9
+
+## Pendiente
+
+- [ ] Crear el repo `cims-bergueda` en GitHub (público), hacer push de `main` y activar Pages (Settings → Pages → Deploy from branch → `main` / root).
+- [ ] Comprobar que la web carga en la URL de Pages (y que se ve el mapa).
+- [x] Guion de la presentación con voz en off (en catalán, **máx. 5 min**): `docs/guio-video.md` y notas del PPTX.
+- [x] Presentación PowerPoint para grabar encima: `docs/presentacio-cims-bergueda.pptx`.
+- [x] Documento del trabajo en PDF: `docs/treball-cims-bergueda.pdf`.
+- [ ] Grabar y subir el vídeo a YouTube como **privado** con la cuenta **@ieb.cat** y compartir el enlace.
+- [ ] Si los fundadores ficticios se cambian por compañeros reales: actualizar nombres en web + documento + este archivo.
+
+## Comandos útiles
+
+```bash
+# vista previa local
+python3 -m http.server 8000   # → http://localhost:8000
+
+# publicar
+git add -A && git commit -m "..." && git push origin main
+
+# activar Pages con gh
+gh api -X POST repos/7m5n2m6tv8-eng/cims-bergueda/pages -f "source[branch]=main" -f "source[path]=/"
+```

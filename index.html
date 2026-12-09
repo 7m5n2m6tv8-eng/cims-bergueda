@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Club Esportiu Cims del Berguedà</title>
+<meta name="description" content="Club de muntanya de Berga: sortides de media muntanya, formació i respecte pel medi al Berguedà.">
+<meta name="theme-color" content="#1f3b2d">
+<meta property="og:title" content="Club Esportiu Cims del Berguedà">
+<meta property="og:description" content="Club de muntanya de Berga: sortides de media muntanya, formació i respecte pel medi al Berguedà.">
+<meta property="og:image" content="img/web-inici.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='19' fill='%231f3b2d'/%3E%3Cpath d='M6 29 L16 14 L21 21 L25 16 L34 29 Z' fill='%23f6f4ef'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pine:#1f3b2d; --pine-2:#2c5340; --rock:#6b6257; --snow:#f6f4ef; --paper:#fffdf8;
+  --sun:#d9822b; --ink:#1d1d1b; --muted:#5d5a54; --line:#e3ddd2;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--snow);line-height:1.6}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;color:var(--pine)}
+a{color:var(--pine-2)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+/* nav */
+header.nav{position:sticky;top:0;z-index:20;background:rgba(246,244,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:Fraunces,serif;font-weight:700;color:var(--pine);text-decoration:none;font-size:1.1rem}
+.brand svg{width:34px;height:34px}
+nav ul{display:flex;gap:22px;list-style:none}
+nav a{text-decoration:none;color:var(--ink);font-size:.92rem;font-weight:500}
+nav a:hover,nav a.active{color:var(--sun)}
+.menu-btn{display:none;background:none;border:0;font-size:1.6rem;color:var(--pine);cursor:pointer}
+
+/* hero */
+.hero{position:relative;background:linear-gradient(180deg,#cfe0e6 0%,#eef2ea 60%,var(--snow) 100%);overflow:hidden}
+.hero .wrap{position:relative;z-index:2;padding:96px 24px 200px}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;font-weight:600;color:var(--sun)}
+.hero h1{font-size:clamp(2.4rem,6vw,4.2rem);max-width:760px;margin:12px 0 18px}
+.hero p{max-width:560px;font-size:1.1rem;color:#33413a}
+.btns{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;text-decoration:none;font-size:.95rem}
+.btn.primary{background:var(--pine);color:#fff}
+.btn.primary:hover{background:var(--pine-2)}
+.btn.ghost{border:1.5px solid var(--pine);color:var(--pine)}
+.mountains{position:absolute;left:0;right:0;bottom:0;width:100%;height:240px;z-index:1}
+
+/* sections */
+section{padding:88px 0}
+section h2{font-size:clamp(1.8rem,3.4vw,2.6rem);margin-bottom:14px}
+.lead{color:var(--muted);max-width:680px;font-size:1.05rem;margin-bottom:36px}
+.grid{display:grid;gap:20px}
+.g2{grid-template-columns:repeat(2,1fr)} .g3{grid-template-columns:repeat(3,1fr)} .g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:26px}
+.card h3{font-size:1.2rem;margin-bottom:8px}
+.card p,.card li{color:var(--muted);font-size:.96rem}
+.card ul{padding-left:18px}
+.num{font-family:Fraunces,serif;font-size:2.4rem;color:var(--sun);font-weight:700}
+.alt{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tag{display:inline-block;font-size:.75rem;font-weight:600;padding:3px 10px;border-radius:999px;background:#e8efe9;color:var(--pine);margin-bottom:10px}
+.tag.orange{background:#f8e7d4;color:#8a4a10}
+
+/* timeline */
+.timeline{border-left:2px solid var(--line);padding-left:26px;display:grid;gap:26px}
+.timeline div{position:relative}
+.timeline div::before{content:"";position:absolute;left:-33px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--sun)}
+.timeline strong{font-family:Fraunces,serif;color:var(--pine)}
+
+/* activities */
+.act{display:flex;flex-direction:column;justify-content:space-between}
+.meta{display:flex;gap:14px;flex-wrap:wrap;font-size:.85rem;color:var(--rock);margin-top:14px;border-top:1px dashed var(--line);padding-top:12px}
+
+/* pricing */
+.price{font-family:Fraunces,serif;font-size:2.2rem;color:var(--pine);margin:6px 0}
+.price small{font-size:.95rem;color:var(--muted);font-family:Inter}
+
+/* docs accordion */
+details{background:var(--paper);border:1px solid var(--line);border-radius:14px;margin-bottom:12px}
+summary{cursor:pointer;padding:18px 22px;font-weight:600;color:var(--pine);list-style:none;display:flex;justify-content:space-between}
+summary::after{content:"+";font-size:1.3rem;color:var(--sun)}
+details[open] summary::after{content:"–"}
+.doc{padding:0 22px 22px;color:#3b3934;font-size:.95rem}
+.doc h4{font-family:Fraunces,serif;color:var(--pine);margin:18px 0 6px}
+.doc p,.doc li{margin-bottom:8px}
+.doc ol,.doc ul{padding-left:20px}
+.doc table{border-collapse:collapse;width:100%;margin:10px 0;font-size:.9rem}
+.doc th,.doc td{border:1px solid var(--line);padding:8px 10px;text-align:left}
+.doc th{background:#eef2ea}
+.note{font-size:.85rem;color:var(--rock);font-style:italic}
+
+/* steps */
+.steps{counter-reset:s;display:grid;gap:14px}
+.steps li{list-style:none;counter-increment:s;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 20px 18px 66px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:18px;top:16px;width:32px;height:32px;border-radius:50%;background:var(--pine);color:#fff;display:grid;place-items:center;font-weight:600}
+.steps strong{color:var(--pine)}
+
+/* form */
+form{display:grid;gap:12px}
+input,select,textarea{font:inherit;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:#fff}
+form button{border:0;cursor:pointer}
+#form-ok{display:none;color:var(--pine-2);font-weight:600}
+
+/* downloads */
+.dl{display:flex;align-items:center;gap:16px;text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
+.dl:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(31,59,45,.12)}
+.dl .ic{flex:none;width:52px;height:52px;border-radius:12px;display:grid;place-items:center;font-weight:700;font-size:.8rem;color:#fff;background:var(--pine)}
+.dl .ic.o{background:var(--sun)}
+.dl small{display:block;color:var(--muted)}
+footer{background:var(--pine);color:#d9e3dc;padding:48px 0;font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer strong{color:#fff;font-family:Fraunces,serif;font-size:1.1rem}
+footer a{color:#fff}
+
+@media (max-width:860px){
+  .g3,.g4{grid-template-columns:1fr 1fr}
+  nav ul{display:none;position:absolute;top:64px;left:0;right:0;background:var(--snow);flex-direction:column;padding:16px 24px;border-bottom:1px solid var(--line)}
+  nav ul.open{display:flex}
+  .menu-btn{display:block}
+}
+@media (max-width:560px){.g2,.g3,.g4{grid-template-columns:1fr}section{padding:64px 0}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#inici" class="brand" aria-label="Inici">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#1f3b2d"/><path d="M6 29 L16 14 L21 21 L25 16 L34 29 Z" fill="#f6f4ef"/><path d="M16 14 L19 18.5 L17.5 18 L16 20 L14.6 18 L13.4 18.6 Z" fill="#d9822b"/></svg>
+      Cims del Berguedà
+    </a>
+    <nav>
+      <button class="menu-btn" aria-label="Obrir menú" onclick="document.querySelector('nav ul').classList.toggle('open')">☰</button>
+      <ul>
+        <li><a href="#club">El club</a></li>
+        <li><a href="#activitats">Activitats</a></li>
+        <li><a href="#soci">Fes-te soci</a></li>
+        <li><a href="#documents">Documents</a></li>
+        <li><a href="#registre">Registre</a></li>
+        <li><a href="#contacte">Contacte</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<div class="hero" id="inici">
+  <div class="wrap">
+    <span class="eyebrow">Club de muntanya · Berga · des de 2026</span>
+    <h1>Muntanya segura, a prop de casa i lluny de les multituds.</h1>
+    <p>Som un club esportiu sense ànim de lucre que organitza sortides de media muntanya al Berguedà i al Prepirineu, amb tècnics formats, assegurança i respecte pel medi.</p>
+    <div class="btns">
+      <a class="btn primary" href="#soci">Fes-te soci</a>
+      <a class="btn ghost" href="#activitats">Veure sortides</a>
+    </div>
+  </div>
+  <svg class="mountains" viewBox="0 0 1440 240" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 240 L0 150 L160 80 L260 130 L420 40 L560 120 L700 70 L820 140 L980 30 L1120 120 L1260 80 L1440 150 L1440 240Z" fill="#9fb3a6"/>
+    <path d="M980 30 L1010 55 L995 52 L980 62 L965 52 L950 56 Z" fill="#fff"/>
+    <path d="M420 40 L446 62 L432 60 L420 70 L408 60 L396 63 Z" fill="#fff"/>
+    <path d="M0 240 L0 190 L200 130 L360 180 L520 110 L700 175 L880 120 L1060 185 L1240 140 L1440 190 L1440 240Z" fill="#2c5340"/>
+    <path d="M0 240 L0 220 L300 190 L600 225 L900 200 L1200 228 L1440 210 L1440 240Z" fill="#f6f4ef"/>
+  </svg>
+</div>
+
+<!-- CLUB -->
+<section id="club">
+  <div class="wrap">
+    <span class="eyebrow">Qui som</span>
+    <h2>Un club nascut als camins del Berguedà</h2>
+    <p class="lead">L'excursionisme català va néixer el 1876 amb l'Associació Catalanista d'Excursions Científiques. Més de 150 anys després, volem continuar aquesta tradició a la nostra comarca, amb la seguretat i la formació d'avui.</p>
+
+    <div class="grid g2">
+      <div class="card">
+        <h3>La nostra història</h3>
+        <div class="timeline">
+          <div><strong>2025–2026</strong><p>Izan Pimentel, estudiant de tècnic esportiu en media muntanya a l'Institut de l'Esport de Barcelona, guia sortides a la serra d'Ensija i al Catllaràs amb dos companys.</p></div>
+          <div><strong>12 de desembre de 2026</strong><p>Assemblea fundacional a Berga: tres socis fundadors signen l'acta i aproven els estatuts.</p></div>
+          <div><strong>2027</strong><p>Inscripció al Registre d'Entitats Esportives, afiliació a la FEEC i primera temporada de sortides.</p></div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>On som</h3>
+        <p><strong>Seu:</strong> Carrer del Roser, 12, 08600 Berga (local cedit per conveni amb l'Ajuntament).</p>
+        <p style="margin-top:10px"><strong>On sortim:</strong> serra d'Ensija, Pedraforca i Saldes, serra del Catllaràs, Rasos de Peguera, Parc Natural del Cadí-Moixeró i el GR 107. Algunes sortides, a la resta del Pirineu i d'Espanya.</p>
+        <iframe title="Mapa de Berga" style="width:100%;height:200px;border:0;border-radius:12px;margin-top:14px" loading="lazy"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=1.78%2C42.05%2C1.93%2C42.14&amp;layer=mapnik&amp;marker=42.1036%2C1.8456"></iframe>
+      </div>
+    </div>
+
+    <h3 style="margin:48px 0 18px;font-size:1.5rem">Objectius</h3>
+    <div class="grid g3">
+      <div class="card"><div class="num">01</div><h3>Muntanya segura</h3><p>Fomentar l'excursionisme i la media muntanya de manera responsable i accessible.</p></div>
+      <div class="card"><div class="num">02</div><h3>Formació</h3><p>Seguretat, orientació, meteorologia i primers auxilis per als socis.</p></div>
+      <div class="card"><div class="num">03</div><h3>Tècnics titulats</h3><p>Sortides dirigides per tècnics, d'acord amb la Llei 3/2008 de les professions de l'esport.</p></div>
+      <div class="card"><div class="num">04</div><h3>Medi natural</h3><p>Respecte pel territori i coneixement del patrimoni del Berguedà.</p></div>
+      <div class="card"><div class="num">05</div><h3>Per a tothom</h3><p>Apropar la muntanya a joves, famílies i persones amb poca experiència.</p></div>
+      <div class="card"><div class="num">06</div><h3>Autonomia</h3><p>Que cada soci aprengui a sortir a la muntanya pel seu compte.</p></div>
+    </div>
+
+    <div class="grid g2" style="margin-top:20px">
+      <div class="card" style="background:var(--pine);border:0"><h3 style="color:#fff">Missió</h3><p style="color:#d9e3dc">Oferir experiències de muntanya que ens treguin de la zona de confort, en llocs poc turístics que valen la pena, amb seguretat i la formació necessària per ser autònoms.</p></div>
+      <div class="card" style="background:#f8e7d4;border:0"><h3>Visió</h3><p style="color:#5a3c1d">Ser, en cinc anys, el club de referència de la media muntanya al Berguedà: uns 150 socis, afiliats a la FEEC, amb secció de raquetes de neu i, en el futur, de barranquisme.</p></div>
+    </div>
+    <p style="margin-top:20px;color:var(--muted)"><strong>Valors:</strong> seguretat · professionalitat · confiança · autonomia · respecte pel medi · bon tracte amb tothom</p>
+  </div>
+</section>
+
+<!-- ACTIVITATS -->
+<section id="activitats" class="alt">
+  <div class="wrap">
+    <span class="eyebrow">Temporada 2027</span>
+    <h2>Properes sortides</h2>
+    <p class="lead">Totes les sortides les dirigeix un tècnic, amb un màxim de 12 persones per tècnic. Cal llicència FEEC o l'assegurança d'un dia del club.</p>
+    <div class="grid g3">
+      <div class="card act"><div><span class="tag">Excursionisme</span><h3>Gallina Pelada i Roca Blanca</h3><p>Circular des de la Pleta de la Vila, pel refugi d'Ensija. Vistes al Pedraforca.</p></div><div class="meta"><span>Dificultat mitjana</span><span>±1000 m</span><span>Gener</span></div></div>
+      <div class="card act"><div><span class="tag orange">Raquetes de neu</span><h3>Rasos de Peguera</h3><p>Iniciació a les raquetes: tècnica, seguretat a la neu i ús del material.</p></div><div class="meta"><span>Iniciació</span><span>±400 m</span><span>Febrer</span></div></div>
+      <div class="card act"><div><span class="tag">Travessa</span><h3>Serra del Catllaràs amb vivac</h3><p>Dos dies pel Catllaràs, amb nit a la muntanya i formació en orientació.</p></div><div class="meta"><span>Dificultat mitjana</span><span>2 dies</span><span>Abril</span></div></div>
+      <div class="card act"><div><span class="tag">Formació</span><h3>Curs d'orientació</h3><p>Mapa, brúixola i GPS. Teoria al local i pràctica a la muntanya.</p></div><div class="meta"><span>Tots els nivells</span><span>2 sessions</span><span>Març</span></div></div>
+      <div class="card act"><div><span class="tag">Medi natural</span><h3>Neteja de camins</h3><p>Jornada de voluntariat al GR 107, amb el Parc Natural del Cadí-Moixeró.</p></div><div class="meta"><span>Famílies</span><span>Mig dia</span><span>Maig</span></div></div>
+      <div class="card act"><div><span class="tag orange">Curses</span><h3>Entrenament de trail</h3><p>Sortides de grup per preparar curses de muntanya de la comarca.</p></div><div class="meta"><span>Nivell avançat</span><span>Setmanal</span><span>Tot l'any</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SOCI -->
+<section id="soci">
+  <div class="wrap">
+    <span class="eyebrow">Quotes</span>
+    <h2>Fes-te soci</h2>
+    <p class="lead">Quota d'inscripció única de 20 €. Les quotes les aprova cada any l'Assemblea General.</p>
+    <div class="grid g3">
+      <div class="card"><span class="tag">Ple dret</span><h3>Soci adult</h3><div class="price">40 € <small>/ any</small></div><ul><li>Veu i vot a l'Assemblea</li><li>Preu reduït a totes les sortides</li><li>Cursos de formació</li></ul></div>
+      <div class="card"><span class="tag">Fins a 25 anys</span><h3>Soci jove</h3><div class="price">25 € <small>/ any</small></div><ul><li>Els mateixos avantatges</li><li>Els menors necessiten autorització familiar</li><li>Activitats per a joves</li></ul></div>
+      <div class="card"><span class="tag orange">Empreses i amics</span><h3>Soci col·laborador</h3><div class="price">Lliure</div><ul><li>Suport econòmic o material</li><li>Visibilitat al web i a les sortides</li><li>Sense dret a vot</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- DOCUMENTS -->
+<section id="documents" class="alt">
+  <div class="wrap">
+    <span class="eyebrow">Transparència</span>
+    <h2>Documents del club</h2>
+    <p class="lead">El club es regeix pel Decret legislatiu 1/2000 (Text únic de la Llei de l'esport) i pel Decret 58/2010 de les entitats esportives de Catalunya.</p>
+
+    <details>
+      <summary>Acta fundacional</summary>
+      <div class="doc">
+        <p><strong>ACTA DE CONSTITUCIÓ DEL CLUB ESPORTIU CIMS DEL BERGUEDÀ</strong></p>
+        <p>A Berga, el 12 de desembre de 2026, a les 19.00 hores, al local del carrer del Roser, 12, es reuneixen les persones següents, majors d'edat i amb plena capacitat d'obrar:</p>
+        <table><tr><th>Nom i cognoms</th><th>DNI</th><th>Domicili</th></tr>
+          <tr><td>Izan Pimentel Pérez</td><td>XXXXXXXX-X</td><td>Berga (08600)</td></tr>
+          <tr><td>Laia Serra Vilanova</td><td>XXXXXXXX-X</td><td>Gironella (08680)</td></tr>
+          <tr><td>Pol Casals Riu</td><td>XXXXXXXX-X</td><td>Bagà (08695)</td></tr></table>
+        <p>Les persones reunides <strong>ACORDEN</strong>:</p>
+        <ol>
+          <li><strong>Constituir</strong> un club esportiu de règim general, sense ànim de lucre, amb la denominació <em>Club Esportiu Cims del Berguedà</em>, que té com a objectius bàsics el foment, el desenvolupament i la pràctica continuada de l'activitat física i esportiva.</li>
+          <li><strong>Establir</strong> el domicili social al carrer del Roser, 12, 08600 Berga.</li>
+          <li><strong>Fixar</strong> com a modalitat principal l'excursionisme (senderisme i media muntanya) i, com a secundàries, les raquetes de neu i les curses de muntanya. El club es vincularà a la FEEC.</li>
+          <li><strong>Aprovar</strong> els estatuts del club, que totes les persones fundadores signen.</li>
+          <li><strong>Nomenar</strong> la primera Junta Directiva per quatre anys: president, Izan Pimentel Pérez; secretària, Laia Serra Vilanova; tresorer, Pol Casals Riu.</li>
+          <li><strong>Facultar</strong> el president per sol·licitar la inscripció al Registre d'Entitats Esportives de la Generalitat i el NIF.</li>
+          <li><strong>Fixar</strong> la quota d'inscripció en 20 € i la quota anual en 40 € (25 € per a menors de 25 anys).</li>
+        </ol>
+        <p>I, perquè així consti, signen aquesta acta totes les persones fundadores.</p>
+        <p class="note">Dades d'identitat simulades per a un treball acadèmic.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Estatuts</summary>
+      <div class="doc">
+        <h4>Títol I. Disposicions generals</h4>
+        <p><strong>Art. 1. Denominació i naturalesa.</strong> El Club Esportiu Cims del Berguedà és una associació privada, sense ànim de lucre, amb personalitat jurídica pròpia i plena capacitat d'obrar, que té com a objectius bàsics el foment, el desenvolupament i la pràctica continuada de l'activitat física i esportiva.</p>
+        <p><strong>Art. 2. Règim jurídic.</strong> Es regeix pel Decret legislatiu 1/2000, el Decret 58/2010 (modificat pel Decret 55/2012), aquests estatuts i el reglament de règim intern. La seva estructura és democràtica.</p>
+        <p><strong>Art. 3. Modalitats.</strong> Principal: excursionisme. Secundàries: raquetes de neu i curses de muntanya. L'Assemblea pot crear noves seccions.</p>
+        <p><strong>Art. 4. Domicili.</strong> Carrer del Roser, 12, 08600 Berga. El canvi l'acorda l'Assemblea i es comunica al Registre.</p>
+        <p><strong>Art. 5. Àmbit i durada.</strong> Catalunya, per temps indefinit.</p>
+        <p><strong>Art. 6. Activitats.</strong> Sortides, travessies, cursos de formació, conservació del medi, xerrades i activitats per a joves i famílies.</p>
+        <h4>Títol II. Els socis</h4>
+        <p><strong>Art. 7. Tipus.</strong> De ple dret (majors d'edat, amb vot), infantils i juvenils (amb autorització familiar) i col·laboradors.</p>
+        <p><strong>Art. 8. Admissió.</strong> Sol·licitud per escrit, pagament de la quota i acceptació dels estatuts. Resol la Junta Directiva.</p>
+        <p><strong>Art. 9. Drets.</strong> Participar en les activitats, assistir a l'Assemblea, elegir i ser elegit, ser informat de la gestió i tenir l'assegurança corresponent.</p>
+        <p><strong>Art. 10. Deures.</strong> Complir els estatuts i els acords, pagar les quotes, seguir les indicacions del tècnic, respectar el medi i les persones, i tenir llicència quan calgui.</p>
+        <p><strong>Art. 11. Baixa.</strong> Per voluntat pròpia, per impagament durant més de sis mesos o per sanció ferma.</p>
+        <h4>Títol III. Òrgans de govern</h4>
+        <p><strong>Art. 12. Òrgans.</strong> Assemblea General, Junta Directiva i president.</p>
+        <p><strong>Art. 13. Assemblea General.</strong> Òrgan sobirà. L'ordinària es reuneix com a mínim un cop l'any, dins dels sis mesos següents al tancament de l'exercici, i aprova memòria, comptes, pla d'activitats, pressupost i quotes. L'extraordinària tracta eleccions, modificació d'estatuts, vot de censura, seccions i dissolució. Es convoca per escrit, per acord de la Junta o a petició del 15% dels socis. Els acords es prenen per majoria simple, excepte la modificació d'estatuts i la dissolució (dues terceres parts).</p>
+        <p><strong>Art. 14. Junta Directiva.</strong> President, secretari, tresorer i fins a quatre vocals, amb composició equilibrada entre dones i homes. Elecció per sufragi lliure, directe, igual, presencial i secret. Mandat de quatre anys. Càrrecs no remunerats. Vot de censura: el demana el 15% dels socis i s'aprova per dues terceres parts.</p>
+        <p><strong>Art. 15. Càrrecs.</strong> El president representa el club; el secretari porta els llibres d'actes i de socis; el tresorer porta la comptabilitat.</p>
+        <h4>Títol IV. Règim econòmic</h4>
+        <p><strong>Art. 16. Recursos.</strong> Quotes, activitats, subvencions, patrocini, mecenatge i donacions. Els beneficis es destinen als objectius del club.</p>
+        <p><strong>Art. 17. Exercici i llibres.</strong> Any natural. Llibre de socis, llibre d'actes i llibres de comptabilitat.</p>
+        <h4>Títol V. Règim disciplinari</h4>
+        <p><strong>Art. 18.</strong> Infraccions lleus, greus i molt greus. Sancions des de l'amonestació fins a la pèrdua de la condició de soci, sempre amb expedient i dret a al·legacions.</p>
+        <h4>Títol VI. Modificació i dissolució</h4>
+        <p><strong>Art. 19.</strong> Els estatuts es modifiquen en Assemblea extraordinària i el canvi s'inscriu al Registre.</p>
+        <p><strong>Art. 20.</strong> En cas de dissolució, el patrimoni es destina a una entitat esportiva sense ànim de lucre del Berguedà.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Normes de funcionament</summary>
+      <div class="doc">
+        <ol>
+          <li><strong>Inscripció:</strong> al web o al local, fins dos dies abans. El tècnic pot denegar la participació si el nivell no és adequat.</li>
+          <li><strong>Ràtio:</strong> màxim 12 persones per tècnic en media muntanya.</li>
+          <li><strong>Assegurança:</strong> llicència FEEC o assegurança d'un dia del club. El club té una pòlissa de responsabilitat civil.</li>
+          <li><strong>Menors:</strong> autorització signada del pare, la mare o la persona tutora.</li>
+          <li><strong>Material:</strong> obligatori el que indica la fitxa de cada sortida.</li>
+          <li><strong>Seguretat:</strong> el tècnic pot modificar o anul·lar la sortida per meteorologia o seguretat; si s'anul·la, es retorna l'import.</li>
+          <li><strong>Medi natural:</strong> cap residu, no sortir dels camins, respectar fauna, flora i espais protegits.</li>
+          <li><strong>Conducta:</strong> respecte per tothom. Qualsevol conducta violenta, racista o discriminatòria és una infracció molt greu.</li>
+        </ol>
+      </div>
+    </details>
+
+    <h3 style="margin:40px 0 16px;font-size:1.4rem">Descàrregues</h3>
+    <div class="grid g3">
+      <a class="card dl" href="docs/treball-cims-bergueda.pdf" download><span class="ic">PDF</span><span><strong>Treball complet</strong><small>Introducció, acta, estatuts, registre i web</small></span></a>
+      <a class="card dl" href="docs/presentacio-cims-bergueda.pptx" download><span class="ic o">PPT</span><span><strong>Presentació</strong><small>8 diapositives amb el guió a les notes</small></span></a>
+      <a class="card dl" href="docs/guio-video.md"><span class="ic">TXT</span><span><strong>Guió del vídeo</strong><small>Veu en off, màxim 5 minuts</small></span></a>
+    </div>
+
+    <h3 style="margin:40px 0 16px;font-size:1.4rem">Junta Directiva</h3>
+    <div class="grid g3">
+      <div class="card"><h3>Izan Pimentel Pérez</h3><p>President · Tècnic esportiu en formació (media muntanya)</p></div>
+      <div class="card"><h3>Laia Serra Vilanova</h3><p>Secretària</p></div>
+      <div class="card"><h3>Pol Casals Riu</h3><p>Tresorer</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- REGISTRE -->
+<section id="registre">
+  <div class="wrap">
+    <span class="eyebrow">Com ens hem constituït</span>
+    <h2>Inscripció al Registre d'Entitats Esportives</h2>
+    <p class="lead">Club esportiu de règim general, inscrit al Registre d'Entitats Esportives de la Generalitat de Catalunya (Decret 34/2010). Núm. de registre: <em>pendent</em>.</p>
+    <ol class="steps">
+      <li><strong>Denominació.</strong> "Club Esportiu" + element diferenciador ("Cims") + territori. Sense coincidències amb altres entitats.</li>
+      <li><strong>Assemblea fundacional.</strong> Tres socis fundadors signen l'acta i els estatuts.</li>
+      <li><strong>Documentació.</strong> Acta, estatuts signats, relació de la Junta Directiva i DNI de les persones fundadores.</li>
+      <li><strong>Sol·licitud telemàtica</strong> a Tràmits gencat (tràmit 21441) amb certificat digital i pagament de la taxa.</li>
+      <li><strong>Resolució</strong> del Registre: número d'inscripció i estatuts diligenciats.</li>
+      <li><strong>NIF</strong> a l'Agència Tributària (model 036).</li>
+      <li><strong>Posada en marxa:</strong> compte bancari, assegurança de responsabilitat civil, afiliació a la FEEC i llibres oficials.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- CONTACTE -->
+<section id="contacte" class="alt">
+  <div class="wrap grid g2">
+    <div>
+      <span class="eyebrow">Parlem</span>
+      <h2>Contacte</h2>
+      <p class="lead">Vols venir a una sortida de prova o fer-te soci? Escriu-nos.</p>
+      <p><strong>Adreça:</strong> Carrer del Roser, 12, 08600 Berga</p>
+      <p><strong>Correu:</strong> info@cimsdelbergueda.cat</p>
+      <p><strong>Horari del local:</strong> dijous de 19 a 21 h</p>
+    </div>
+    <form onsubmit="event.preventDefault();document.getElementById('form-ok').style.display='block';this.reset();">
+      <input required placeholder="Nom i cognoms" aria-label="Nom i cognoms">
+      <input required type="email" placeholder="Correu electrònic" aria-label="Correu electrònic">
+      <select aria-label="Motiu"><option>Vull fer-me soci</option><option>Sortida de prova</option><option>Patrocini o col·laboració</option><option>Altres</option></select>
+      <textarea rows="4" placeholder="Missatge" aria-label="Missatge"></textarea>
+      <button class="btn primary" type="submit">Enviar</button>
+      <p id="form-ok">Gràcies! Et respondrem aviat.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><strong>Club Esportiu Cims del Berguedà</strong><br>Entitat esportiva sense ànim de lucre · Berga</div>
+    <div>Treball acadèmic · Organització i Legislació Esportiva (MEE_4)<br>Institut de l'Esport de Barcelona · Entitat i dades fictícies</div>
+  </div>
+</footer>
+<script>
+// menú mòbil: tanca en triar una secció
+document.querySelectorAll('nav ul a').forEach(a=>a.addEventListener('click',()=>document.querySelector('nav ul').classList.remove('open')));
+// marca la secció activa al menú
+const links=[...document.querySelectorAll('nav ul a')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.toggle('active',l.getAttribute('href')==='#'+e.target.id));}}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('main section[id]').forEach(sec=>io.observe(sec));
+</script>
+</body>
+</html>
