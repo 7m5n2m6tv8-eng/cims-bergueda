@@ -71,7 +71,8 @@ cims-bergueda/
 ├── img/         # capturas de la web (PDF, PPTX, og:image); img/guio/ = diapositivas exportadas de Google Slides
 ├── docs/
 │   ├── treball-cims-bergueda.pdf      # documento del trabajo (puntos 1–5 + fuentes)
-│   ├── presentacio-cims-bergueda.pptx # 8 diapositivas, guion en las notas
+│   ├── presentacio-cims-bergueda.pdf  # PRESENTACIÓN PRINCIPAL (16:9, estilo web); fuente docs/font/presentacio.html
+│   ├── presentacio-cims-bergueda.pptx # misma presentación en PowerPoint (Izan no lo podía abrir)
 │   ├── guio-video.md / .pdf           # guion voz en off, ≤5 min (626 palabras, tiempos según palabras)
 │   └── font/treball.html              # fuente del PDF (Chromium → PDF A4)
 ├── README.md
