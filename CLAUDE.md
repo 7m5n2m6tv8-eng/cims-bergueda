@@ -90,7 +90,8 @@ Paleta en `:root`: `--pine #1f3b2d`, `--pine-2 #2c5340`, `--sun #d9822b`, `--sno
 
 ## Pendiente
 
-- [ ] Crear el repo `cims-bergueda` en GitHub (público), hacer push de `main` y activar Pages (Settings → Pages → Deploy from branch → `main` / root).
+- [x] Crear el repo y hacer push de `main` (2026-12-09).
+- [ ] Activar Pages (solo desde GitHub: la API de Pages está bloqueada desde la sesión cloud) (Settings → Pages → Deploy from branch → `main` / root).
 - [ ] Comprobar que la web carga en la URL de Pages (y que se ve el mapa).
 - [x] Guion de la presentación con voz en off (en catalán, **máx. 5 min**): `docs/guio-video.md` y notas del PPTX.
 - [x] Presentación PowerPoint para grabar encima: `docs/presentacio-cims-bergueda.pptx`.
