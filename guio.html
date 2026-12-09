@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ca"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guió del vídeo · Club Esportiu Cims del Berguedà</title>
+<meta name="theme-color" content="#1f3b2d">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--pine:#1f3b2d;--pine-2:#2c5340;--sun:#d9822b;--snow:#f6f4ef;--paper:#fffdf8;--ink:#1d1d1b;--muted:#5d5a54;--line:#e3ddd2;--fs:1.08rem}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--snow);color:var(--ink);line-height:1.6}
+h1,h2{font-family:Fraunces,Georgia,serif;color:var(--pine);line-height:1.15}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+header{background:var(--pine);color:#d9e3dc;padding:36px 0 28px}
+header h1{color:#fff;font-size:clamp(1.8rem,5vw,2.6rem);margin:6px 0 8px}
+.eb{color:var(--sun);text-transform:uppercase;letter-spacing:.14em;font-size:.75rem;font-weight:600}
+header a{color:#fff}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.stats span{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:999px;padding:5px 12px;font-size:.85rem}
+.stats b{color:#fff}
+.bar-wrap{position:sticky;top:0;z-index:10;background:rgba(246,244,239,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:12px 0}
+.bar{display:flex;gap:3px;height:30px;position:relative}
+.seg{background:#dfe6df;border-radius:6px;display:grid;place-items:center;font-size:.75rem;font-weight:600;color:var(--pine);text-decoration:none;position:relative;overflow:hidden}
+.seg.on{background:var(--sun);color:#fff} .seg.done{background:var(--pine-2);color:#fff}
+.ctrl{display:flex;align-items:center;gap:10px;margin-top:10px;flex-wrap:wrap}
+.clock{font-family:Fraunces,serif;font-size:1.5rem;color:var(--pine);min-width:110px}
+.clock small{font-family:Inter;font-size:.8rem;color:var(--muted)}
+button{font:inherit;font-weight:600;font-size:.9rem;border:0;border-radius:999px;padding:8px 16px;cursor:pointer;background:var(--pine);color:#fff}
+button.ghost{background:transparent;border:1.5px solid var(--pine);color:var(--pine)}
+.legend{font-size:.8rem;color:var(--muted);margin-left:auto}
+main{padding:28px 0 60px;display:grid;gap:18px}
+.step{display:grid;grid-template-columns:300px 1fr;gap:22px;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:18px;scroll-margin-top:130px;transition:box-shadow .2s,border-color .2s}
+.step.on{border-color:var(--sun);box-shadow:0 10px 30px rgba(217,130,43,.18)}
+.step.done{opacity:.55}
+.thumb{position:relative}
+.thumb img{width:100%;border-radius:10px;border:1px solid var(--line);display:block}
+.thumb .n{position:absolute;top:-10px;left:-10px;width:34px;height:34px;border-radius:50%;background:var(--sun);color:#fff;display:grid;place-items:center;font-weight:700;box-shadow:0 2px 6px rgba(0,0,0,.2)}
+.top{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:.8rem}
+.time{background:var(--pine);color:#fff;border-radius:999px;padding:2px 10px;font-weight:600}
+.dur{color:var(--muted)} .pt{background:#f8e7d4;color:#8a4a10;border-radius:999px;padding:2px 10px;font-weight:600}
+.step h2{font-size:1.35rem;margin:8px 0 6px}
+.act{font-size:.88rem;color:var(--pine-2);background:#eef2ea;border-radius:10px;padding:6px 10px;margin-bottom:10px}
+.say{font-size:var(--fs);color:#2b2a27}
+mark{background:linear-gradient(transparent 55%,#f6d3ad 55%);color:inherit;font-weight:600}
+.prog{height:4px;background:var(--line);border-radius:4px;margin-top:12px;overflow:hidden} .prog i{display:block;height:100%;width:0;background:var(--sun)}
+.tips{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:20px 22px}
+.tips h2{font-size:1.2rem;margin-bottom:8px} .tips li{margin:0 0 6px 18px}
+body.big{--fs:1.6rem} body.big .step{grid-template-columns:1fr} body.big .thumb{max-width:320px}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:0 0 40px}
+@media (max-width:720px){.step{grid-template-columns:1fr} .legend{display:none}}
+@media print{.bar-wrap,.ctrl{display:none} .step{break-inside:avoid;opacity:1!important} header{-webkit-print-color-adjust:exact;print-color-adjust:exact} body{background:#fff}}
+</style></head><body>
+<header><div class="wrap">
+ <span class="eb">Guió visual del vídeo · veu en off</span>
+ <h1>Club Esportiu Cims del Berguedà</h1>
+ <p>Què dir i què mostrar a cada moment. Prem <b>▶ Començar</b> en gravar: el cronòmetre marca la diapositiva on hauries de ser.</p>
+ <div class="stats"><span><b>4:50</b> durada prevista</span><span><b>5:00</b> màxim</span><span><b>8</b> diapositives</span><span><b>626</b> paraules</span><span><a href="./">← Tornar a la web</a></span></div>
+</div></header>
+<div class="bar-wrap"><div class="wrap">
+ <div class="bar" id="bar"><a href="#d1" class="seg" style="flex:26" title="Portada"><span>1</span></a><a href="#d2" class="seg" style="flex:43" title="Context històric i ubicació"><span>2</span></a><a href="#d3" class="seg" style="flex:43" title="Objectius, missió i visió"><span>3</span></a><a href="#d4" class="seg" style="flex:36" title="Acta fundacional"><span>4</span></a><a href="#d5" class="seg" style="flex:38" title="Estatuts i normes"><span>5</span></a><a href="#d6" class="seg" style="flex:46" title="Inscripció al Registre"><span>6</span></a><a href="#d7" class="seg" style="flex:39" title="Pàgina web"><span>7</span></a><a href="#d8" class="seg" style="flex:19" title="Tancament"><span>8</span></a></div>
+ <div class="ctrl"><div class="clock" id="clock">0:00 <small>/ 5:00</small></div>
+  <button id="go">▶ Començar</button><button class="ghost" id="reset">↺ Reiniciar</button><button class="ghost" id="big">Aa Lletra gran</button>
+  <span class="legend">Les paraules <mark>marcades</mark> són les idees clau</span></div>
+</div></div>
+<main class="wrap">
+<article class="step" id="d1" data-a="0" data-b="26">
+  <div class="thumb"><img src="img/guio/d-1.jpg" alt="Diapositiva 1: Portada" loading="lazy"><span class="n">1</span></div>
+  <div class="body">
+    <div class="top"><span class="time">0:00 – 0:26</span><span class="dur">26 s · 56 paraules</span><span class="pt">Presentació del treball</span></div>
+    <h2>Portada</h2>
+    <p class="act">🎬 Diapositiva 1 a pantalla completa.</p>
+    <p class="say">Hola, sóc l'Izan Pimentel, estudiant de tècnic esportiu en media muntanya a l'Institut de l'Esport de Barcelona. En aquest vídeo presento el meu treball final d'Organització i Legislació Esportiva: la creació del <mark>Club Esportiu Cims del Berguedà</mark>, un club de muntanya amb seu a Berga. És una entitat <mark>fictícia</mark>, però l'he muntada seguint la <mark>normativa real</mark>.</p>
+    <div class="prog"><i></i></div>
+  </div>
+</article>
+<article class="step" id="d2" data-a="26" data-b="69">
+  <div class="thumb"><img src="img/guio/d-2.jpg" alt="Diapositiva 2: Context històric i ubicació" loading="lazy"><span class="n">2</span></div>
+  <div class="body">
+    <div class="top"><span class="time">0:26 – 1:09</span><span class="dur">43 s · 93 paraules</span><span class="pt">Punt 1 · a i b</span></div>
+    <h2>Context històric i ubicació</h2>
+    <p class="act">🎬 Diapositiva 2. Assenyala la seu i les zones.</p>
+    <p class="say">L'excursionisme català va néixer el <mark>1876</mark>, i des d'aleshores els clubs de muntanya són una part essencial de l'associacionisme del país. El club neix de la meva experiència guiant sortides amb dos companys a la <mark>serra d'Ensija</mark> i al <mark>Catllaràs</mark>. Vam veure que al Berguedà hi ha muntanyes boniques i poc massificades, però pocs clubs amb sortides dirigides per tècnics. La seu és al <mark>carrer del Roser</mark> de Berga, en un local cedit per l'Ajuntament, i les sortides es fan a l'Ensija, el Pedraforca, el Catllaràs, els Rasos de Peguera i el Cadí-Moixeró.</p>
+    <div class="prog"><i></i></div>
+  </div>
+</article>
+<article class="step" id="d3" data-a="69" data-b="112">
+  <div class="thumb"><img src="img/guio/d-3.jpg" alt="Diapositiva 3: Objectius, missió i visió" loading="lazy"><span class="n">3</span></div>
+  <div class="body">
+    <div class="top"><span class="time">1:09 – 1:52</span><span class="dur">43 s · 93 paraules</span><span class="pt">Punt 1 · c i d</span></div>
+    <h2>Objectius, missió i visió</h2>
+    <p class="act">🎬 Diapositiva 3. Recorre les 6 caixes i després missió i visió.</p>
+    <p class="say">Els objectius són <mark>sis</mark>: muntanya segura i accessible, formació en seguretat, orientació i meteorologia, sortides sempre dirigides per un tècnic, com diu la <mark>Llei 3/2008</mark> de les professions de l'esport, respecte pel medi, apropar la muntanya a tothom i fer els socis autònoms. La <mark>missió</mark> és treure la gent de la zona de confort en llocs poc turístics, però amb seguretat. I la <mark>visió</mark>: en cinc anys, ser el club de referència de la media muntanya al Berguedà, amb uns <mark>150 socis</mark>, afiliats a la FEEC i amb secció de raquetes de neu.</p>
+    <div class="prog"><i></i></div>
+  </div>
+</article>
+<article class="step" id="d4" data-a="112" data-b="148">
+  <div class="thumb"><img src="img/guio/d-4.jpg" alt="Diapositiva 4: Acta fundacional" loading="lazy"><span class="n">4</span></div>
+  <div class="body">
+    <div class="top"><span class="time">1:52 – 2:28</span><span class="dur">36 s · 78 paraules</span><span class="pt">Punt 2</span></div>
+    <h2>Acta fundacional</h2>
+    <p class="act">🎬 Diapositiva 4. Primer els 3 fundadors, després els acords.</p>
+    <p class="say">L'acta fundacional es signa a Berga el <mark>12 de desembre de 2026</mark>. La llei demana un mínim de <mark>tres persones físiques</mark>, i per això som tres fundadors. A l'acta acordem constituir un club esportiu de <mark>règim general</mark> i sense ànim de lucre, fixem la seu i les modalitats, aprovem els estatuts, nomenem la Junta Directiva per <mark>quatre anys</mark>, amb mi de president, i fixem les quotes: <mark>20 euros</mark> d'inscripció i 40 a l'any, o 25 per als joves.</p>
+    <div class="prog"><i></i></div>
+  </div>
+</article>
+<article class="step" id="d5" data-a="148" data-b="186">
+  <div class="thumb"><img src="img/guio/d-5.jpg" alt="Diapositiva 5: Estatuts i normes" loading="lazy"><span class="n">5</span></div>
+  <div class="body">
+    <div class="top"><span class="time">2:28 – 3:06</span><span class="dur">38 s · 82 paraules</span><span class="pt">Punt 3</span></div>
+    <h2>Estatuts i normes</h2>
+    <p class="act">🎬 Diapositiva 5. Títols a l&#x27;esquerra, normes a la dreta.</p>
+    <p class="say">Els estatuts tenen <mark>vint articles</mark> en sis títols, seguint el <mark>Decret 58/2010</mark> de les entitats esportives de Catalunya: disposicions generals, socis, òrgans de govern, règim econòmic, règim disciplinari i dissolució. L'<mark>Assemblea General</mark> és l'òrgan sobirà i es reuneix com a mínim un cop l'any. La Junta s'escull per sufragi lliure, directe i secret, amb paritat. Les normes de funcionament són pràctiques: màxim <mark>dotze persones</mark> per tècnic, llicència FEEC o assegurança d'un dia, autorització per als menors, i <mark>cap residu</mark> a la muntanya.</p>
+    <div class="prog"><i></i></div>
+  </div>
+</article>
+<article class="step" id="d6" data-a="186" data-b="232">
+  <div class="thumb"><img src="img/guio/d-6.jpg" alt="Diapositiva 6: Inscripció al Registre" loading="lazy"><span class="n">6</span></div>
+  <div class="body">
+    <div class="top"><span class="time">3:06 – 3:52</span><span class="dur">46 s · 98 paraules</span><span class="pt">Punt 4</span></div>
+    <h2>Inscripció al Registre</h2>
+    <p class="act">🎬 Diapositiva 6. Segueix els passos de l&#x27;1 al 7.</p>
+    <p class="say">Per existir legalment, el club s'ha d'inscriure al Registre d'Entitats Esportives, regulat pel <mark>Decret 34/2010</mark>. Hem triat el <mark>règim general</mark> perquè no limita el nombre de socis i ens permet tenir Junta Directiva. Els passos són: triar la denominació, amb "Club Esportiu" i un element diferenciador; fer l'assemblea fundacional; preparar l'acta, els estatuts, la relació de la Junta i els DNI; fer la sol·licitud telemàtica a Tràmits gencat, el tràmit <mark>21441</mark>, amb certificat digital i la taxa; esperar la resolució; demanar el NIF amb el <mark>model 036</mark>, i finalment obrir compte, contractar l'assegurança i afiliar-nos a la <mark>FEEC</mark>.</p>
+    <div class="prog"><i></i></div>
+  </div>
+</article>
+<article class="step" id="d7" data-a="232" data-b="271">
+  <div class="thumb"><img src="img/guio/d-7.jpg" alt="Diapositiva 7: Pàgina web" loading="lazy"><span class="n">7</span></div>
+  <div class="body">
+    <div class="top"><span class="time">3:52 – 4:31</span><span class="dur">39 s · 86 paraules</span><span class="pt">Punt 5</span></div>
+    <h2>Pàgina web</h2>
+    <p class="act">🎬 Canvia al navegador amb la web i fes scroll per cada secció.</p>
+    <p class="say">Finalment, la pàgina web. És una web d'una sola pàgina, adaptada a mòbil i publicada a <mark>GitHub Pages</mark>. A l'inici expliquem qui som; a "<mark>El club</mark>" hi ha la història, el mapa, els objectius, la missió i la visió; a "<mark>Activitats</mark>", les sis sortides de la temporada 2027, com la Gallina Pelada o les raquetes als Rasos de Peguera; a "<mark>Fes-te soci</mark>", les quotes; a "<mark>Documents</mark>", l'acta, els estatuts i les normes; a "<mark>Registre</mark>", els passos de la inscripció, i al final, un formulari de contacte.</p>
+    <div class="prog"><i></i></div>
+  </div>
+</article>
+<article class="step" id="d8" data-a="271" data-b="290">
+  <div class="thumb"><img src="img/guio/d-8.jpg" alt="Diapositiva 8: Tancament" loading="lazy"><span class="n">8</span></div>
+  <div class="body">
+    <div class="top"><span class="time">4:31 – 4:50</span><span class="dur">19 s · 40 paraules</span><span class="pt">Conclusió</span></div>
+    <h2>Tancament</h2>
+    <p class="act">🎬 Diapositiva 8. Acaba amb un somriure 🙂</p>
+    <p class="say">En resum, el Club Esportiu Cims del Berguedà vol oferir <mark>muntanya segura</mark>, a prop de casa i lluny de les multituds, amb sis valors: seguretat, professionalitat, confiança, autonomia, respecte pel medi i bon tracte amb tothom. <mark>Moltes gràcies</mark> per escoltar-me!</p>
+    <div class="prog"><i></i></div>
+  </div>
+</article>
+<section class="tips"><h2>Consells per gravar</h2><ul>
+<li>Obre la presentació de Google a pantalla completa i grava la pantalla (QuickTime, OBS o la gravadora del mòbil/Mac).</li>
+<li>Obre aquest guió en un altre dispositiu (mòbil o tauleta) amb <b>Lletra gran</b> i prem <b>▶ Començar</b> alhora que la gravació.</li>
+<li>Parla tranquil: si vas per davant del cronòmetre, bé; si vas per darrere, salta frases no marcades.</li>
+<li>Si et passes de 5 minuts, retalla primer la diapositiva 5 i els passos 6–7 de la 6.</li>
+<li>Puja el vídeo a YouTube com a <b>Ocult</b> des del compte <b>@ieb.cat</b> i comparteix l'enllaç.</li>
+</ul></section>
+</main>
+<footer>Treball acadèmic · MEE_4 · Institut de l'Esport de Barcelona · Entitat i dades fictícies</footer>
+<script>
+const steps=[...document.querySelectorAll('.step')],segs=[...document.querySelectorAll('.seg')],clock=document.getElementById('clock'),go=document.getElementById('go');
+let t0=null,acc=0,timer=null,last=-1;
+const fmt=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+function paint(t){clock.innerHTML=fmt(t)+' <small>/ 5:00</small>';clock.style.color=t>300?'#b3261e':'';
+ let cur=-1;steps.forEach((s,i)=>{const a=+s.dataset.a,b=+s.dataset.b;const on=t>=a&&t<b;if(on)cur=i;
+  s.classList.toggle('on',on);s.classList.toggle('done',t>=b);segs[i].classList.toggle('on',on);segs[i].classList.toggle('done',t>=b);
+  s.querySelector('.prog i').style.width=Math.max(0,Math.min(1,(t-a)/(b-a)))*100+'%';});
+ if(cur!==last&&cur>=0&&timer){steps[cur].scrollIntoView({behavior:'smooth',block:'start'});}last=cur;}
+function now(){return acc+(t0?(Date.now()-t0)/1000:0);}
+go.onclick=()=>{if(timer){acc=now();t0=null;clearInterval(timer);timer=null;go.textContent='▶ Continuar';}else{t0=Date.now();timer=setInterval(()=>paint(now()),250);go.textContent='⏸ Pausa';paint(now());}};
+document.getElementById('reset').onclick=()=>{clearInterval(timer);timer=null;t0=null;acc=0;last=-1;go.textContent='▶ Començar';paint(0);steps.forEach(s=>s.classList.remove('done','on'));window.scrollTo(0,0);};
+document.getElementById('big').onclick=()=>document.body.classList.toggle('big');
+</script>
+</body></html>

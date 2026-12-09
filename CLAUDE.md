@@ -67,11 +67,12 @@ Fuentes: guía de trámites FCTT (fctt.cat/wp-content/uploads/2026/03/guia_trami
 ```
 cims-bergueda/
 ├── index.html   # web completa del club (incluye bloque «Descàrregues» en #documents)
-├── img/         # capturas de la web (las usan el PDF, el PPTX y og:image)
+├── guio.html    # guion VISUAL del vídeo: miniaturas de diapositivas, tiempos, texto, cronómetro, letra grande
+├── img/         # capturas de la web (PDF, PPTX, og:image); img/guio/ = diapositivas exportadas de Google Slides
 ├── docs/
 │   ├── treball-cims-bergueda.pdf      # documento del trabajo (puntos 1–5 + fuentes)
 │   ├── presentacio-cims-bergueda.pptx # 8 diapositivas, guion en las notas
-│   ├── guio-video.md                  # guion voz en off, ≤5 min (~645 palabras)
+│   ├── guio-video.md / .pdf           # guion voz en off, ≤5 min (626 palabras, tiempos según palabras)
 │   └── font/treball.html              # fuente del PDF (Chromium → PDF A4)
 ├── README.md
 ├── CLAUDE.md    # este archivo
@@ -86,6 +87,7 @@ Paleta en `:root`: `--pine #1f3b2d`, `--pine-2 #2c5340`, `--sun #d9822b`, `--sno
 
 - Repo: https://github.com/7m5n2m6tv8-eng/cims-bergueda
 - Web (GitHub Pages): https://7m5n2m6tv8-eng.github.io/cims-bergueda/
+- Presentación en Google Slides (cuenta @ieb.cat de Izan): https://docs.google.com/presentation/d/1YP8cgjrlffDeiUGBpXIb1pyrFxFNilecspXL75rorn8/edit — si se cambia el PPTX, el conector de Drive solo puede subir uno nuevo (no hay conector de Slides)
 - Documento del trabajo (puntos 1–5 + fuentes, exportable a Word/PDF): https://claude.ai/artifact/8NCixJwY4bEaqbSsrbX8Y9
 
 ## Pendiente
