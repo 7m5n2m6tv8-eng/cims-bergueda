@@ -22,6 +22,7 @@ Trabajo final del módulo **MEE_4 Organització i Legislació Esportiva**: crear
 - No inventar normativa. Si un dato legal no está verificado (p. ej. el importe de la tasa), escribir "taxa vigent" o dejarlo marcado como pendiente.
 - La web es **un solo `index.html` autocontenido** (HTML + CSS + JS inline, sin build). Fuentes de Google Fonts (Fraunces + Inter).
 - Cualquier cambio en acta/estatuts/normes debe hacerse **en todos los sitios**: la web (`#documents`), `docs/font/treball.html` (regenerar el PDF) y, si aplica, el PPTX. Deben decir lo mismo.
+- `index.html` es el enlace que se entrega: **no enlazar** desde ahí la presentación, `guio.html` ni `gravar.html` (son herramientas de Izan, solo por URL directa).
 - Commits en catalán o castellano, cortos. Publicación en GitHub Pages desde `main`, raíz (`/`). Hay un `.nojekyll`.
 
 ## Datos del club (fuente de verdad)
