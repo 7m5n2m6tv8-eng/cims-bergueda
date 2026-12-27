@@ -6,13 +6,14 @@ Trabajo final del módulo **MEE_4 Organització i Legislació Esportiva**: crear
 ## Enunciado (literal, en catalán)
 
 > Utilitzant com a referència el temari, i simulant una situació real o bé una de fictícia, has de crear un club esportiu incloent els següents punts:
-> 1. Introducció — a. Context històric · b. Ubicació · c. Objectius · d. Visió
-> 2. Acta fundacional
-> 3. Estatuts i normes de funcionament
-> 4. Inscripció al registre d'entitats esportives
-> 5. Pàgina web
+> 1. Introducció — a. Context històric · b. Ubicació · c. Objectius · d. Visió · e. Referència legislativa
+> 2. Acta fundacional — data i lloc, socis fundadors, acord de constituir el club, aprovació dels estatuts, primera junta directiva i signatures, referència legislativa
+> 3. Estatuts i normes de funcionament — nom, finalitat i domicili; òrgans; drets i deures; finançament, règim disciplinari i dissolució; normes internes; referència legislativa
+> 4. Inscripció al registre d'entitats esportives — sol·licitud; documentació (acta, estatuts i llista de socis); obtenció de la personalitat jurídica; referència
 >
-> Posteriorment, heu de fer una gravació conjunta de la presentació i vídeo personal (no cal que sortiu, podeu utilitzar la veu en off). Cal compartir l'enllaç privat de YouTube utilitzant el compte @ieb.cat.
+> Gravació de la presentació amb veu en off. Enllaç privat de YouTube amb el compte @ieb.cat. **Durada: 4-5 minuts.**
+
+(Versión ampliada del enunciado, 2026-12-27. La página web ya no es un punto: queda como anexo. Trabajo **individual**: Laia y Pol son ficticios.)
 
 ## Reglas de trabajo
 
@@ -57,7 +58,9 @@ Trabajo final del módulo **MEE_4 Organització i Legislació Esportiva**: crear
 - Trámite telemático en Tràmits gencat **21441** "Inscripció al Registre d'Entitats Esportives", con certificado digital + tasa.
 - Después: NIF en Agència Tributària (model 036), cuenta bancaria, seguro de RC, afiliación FEEC, libros (socis, actes, comptabilitat).
 - Denominación: debe incluir "Club Esportiu" + elemento diferenciador; si cita un territorio, añadir nombre propio ("Cims").
-- Junta: mandato entre 4 y 8 años; sufragio libre, directo, igual, presencial y secreto; paridad. Voto de censura: lo pide el 15 % y se aprueba por 2/3.
+- Personalidad jurídica: no decir que "el club existe gracias al Registro". Se constituye con el acta; la inscripción da *reconeixement legal* (art. 6.3 D. 34/2010) y acredita la personalidad ante terceros. Plazo: 3 meses, silencio estimatorio (art. 26).
+- Artículos por apartado: ver las cajas `.llei` de `index.html`.
+- Junta: mandato entre 4 y 8 años (art. 11.6, D. 55/2012); sufragio libre, directo, igual, presencial y secreto; paridad. Voto de censura: lo pide el 15 % y se aprueba por 2/3.
 - Assemblea ordinària: al menos 1 vez al año, dentro de los 6 meses posteriores al cierre del ejercicio.
 
 Fuentes: guía de trámites FCTT (fctt.cat/wp-content/uploads/2026/03/guia_tramits_entitats_esportives.pdf), guía del Consell Esportiu del Baix Empordà (esports.baixemporda.cat/documents/contingut/contingut1896.pdf), apuntes del módulo MEE_4 (bloc 1).
@@ -68,12 +71,13 @@ Fuentes: guía de trámites FCTT (fctt.cat/wp-content/uploads/2026/03/guia_trami
 cims-bergueda/
 ├── index.html   # web completa del club (incluye bloque «Descàrregues» en #documents)
 ├── guio.html    # guion VISUAL del vídeo: miniaturas de diapositivas, tiempos, texto, cronómetro, letra grande
-├── img/         # capturas de la web (PDF, PPTX, og:image); img/guio/ = diapositivas exportadas de Google Slides
+├── gravar.html  # GRABADORA: graba la voz diapositiva a diapositiva y monta el vídeo en el navegador (Chrome)
+├── img/         # capturas de la web (PDF, PPTX, og:image); img/guio/ = diapositivas 1920×1080 renderizadas desde docs/font/presentacio.html
 ├── docs/
 │   ├── treball-cims-bergueda.pdf      # documento del trabajo (puntos 1–5 + fuentes)
 │   ├── presentacio-cims-bergueda.pdf  # PRESENTACIÓN PRINCIPAL (16:9, estilo web); fuente docs/font/presentacio.html
-│   ├── presentacio-cims-bergueda.pptx # misma presentación en PowerPoint (Izan no lo podía abrir)
-│   ├── guio-video.md / .pdf           # guion voz en off, ≤5 min (626 palabras, tiempos según palabras)
+│   ├── presentacio-cims-bergueda.pptx # mismas diapositivas como imagen + guion en las notas
+│   ├── guio-video.md / .pdf           # guion voz en off, 4:42 (592 palabras); el mismo texto está en guio.html, gravar.html y notas del PPTX
 │   └── font/treball.html              # fuente del PDF (Chromium → PDF A4)
 ├── README.md
 ├── CLAUDE.md    # este archivo
@@ -88,14 +92,14 @@ Paleta en `:root`: `--pine #1f3b2d`, `--pine-2 #2c5340`, `--sun #d9822b`, `--sno
 
 - Repo: https://github.com/7m5n2m6tv8-eng/cims-bergueda
 - Web (GitHub Pages): https://7m5n2m6tv8-eng.github.io/cims-bergueda/
-- Presentación en Google Slides (cuenta @ieb.cat de Izan): https://docs.google.com/presentation/d/1YP8cgjrlffDeiUGBpXIb1pyrFxFNilecspXL75rorn8/edit — si se cambia el PPTX, el conector de Drive solo puede subir uno nuevo (no hay conector de Slides)
+- Presentación en Google Slides (cuenta @ieb.cat de Izan): https://docs.google.com/presentation/d/1YP8cgjrlffDeiUGBpXIb1pyrFxFNilecspXL75rorn8/edit — **versión antigua (9/12)**; si se cambia el PPTX, el conector de Drive solo puede subir uno nuevo (no hay conector de Slides)
 - Documento del trabajo (puntos 1–5 + fuentes, exportable a Word/PDF): https://claude.ai/artifact/8NCixJwY4bEaqbSsrbX8Y9
 
 ## Pendiente
 
 - [x] Crear el repo y hacer push de `main` (2026-12-09).
 - [x] Activar Pages (lo hizo Izan desde Settings → Pages, 2026-12-09) (Settings → Pages → Deploy from branch → `main` / root).
-- [ ] Comprobar que la web carga en la URL de Pages (y que se ve el mapa).
+- [x] Comprobar que la web carga en la URL de Pages (y que se ve el mapa).
 - [x] Guion de la presentación con voz en off (en catalán, **máx. 5 min**): `docs/guio-video.md` y notas del PPTX.
 - [x] Presentación PowerPoint para grabar encima: `docs/presentacio-cims-bergueda.pptx`.
 - [x] Documento del trabajo en PDF: `docs/treball-cims-bergueda.pdf`.

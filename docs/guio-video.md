@@ -1,38 +1,39 @@
-# Guió del vídeo (veu en off) · màx. 5 minuts
+# Guió del vídeo (veu en off) · 4-5 minuts
 
-Versió visual amb cronòmetre: https://7m5n2m6tv8-eng.github.io/cims-bergueda/guio.html
+Gravadora: https://7m5n2m6tv8-eng.github.io/cims-bergueda/gravar.html
 
-Ritme tranquil (~130 paraules/minut). Durada prevista: **4:50**.
+Guió amb cronòmetre: https://7m5n2m6tv8-eng.github.io/cims-bergueda/guio.html
+
+Ritme tranquil (~130 paraules/minut). Durada prevista: **4:42** (593 paraules).
 
 ## Diapositiva 1 · Portada
 
-[0:00–0:26] Hola, sóc l'Izan Pimentel, estudiant de tècnic esportiu en media muntanya a l'Institut de l'Esport de Barcelona. En aquest vídeo presento el meu treball final d'Organització i Legislació Esportiva: la creació del Club Esportiu Cims del Berguedà, un club de muntanya amb seu a Berga. És una entitat fictícia, però l'he muntada seguint la normativa real.
+[0:00–0:25] Hola, soc l'Izan Pimentel, estudiant de tècnic esportiu en media muntanya a l'Institut de l'Esport de Barcelona. Aquest és el meu treball final d'Organització i Legislació Esportiva: la creació del Club Esportiu Cims del Berguedà, un club de muntanya amb seu a Berga. El club és fictici, però segueix la normativa real.
 
 ## Diapositiva 2 · Context històric i ubicació
 
-[0:26–1:09] L'excursionisme català va néixer el 1876, i des d'aleshores els clubs de muntanya són una part essencial de l'associacionisme del país. El club neix de la meva experiència guiant sortides amb dos companys a la serra d'Ensija i al Catllaràs. Vam veure que al Berguedà hi ha muntanyes boniques i poc massificades, però pocs clubs amb sortides dirigides per tècnics. La seu és al carrer del Roser de Berga, en un local cedit per l'Ajuntament, i les sortides es fan a l'Ensija, el Pedraforca, el Catllaràs, els Rasos de Peguera i el Cadí-Moixeró.
+[0:25–1:08] L'excursionisme català neix l'any 1876, i des de llavors els clubs de muntanya formen part de la vida associativa del país. La idea d'aquest club surt de les meves sortides a la serra d'Ensija i al Catllaràs. La seu és al carrer del Roser, a Berga, i sortim per l'Ensija, el Pedraforca, el Catllaràs, els Rasos de Peguera i el Cadí-Moixeró. Com a base legal, l'article 43.3 de la Constitució demana als poders públics que fomentin l'esport, i a Catalunya ho regula el Text únic de la Llei de l'esport, del 2000.
 
 ## Diapositiva 3 · Objectius, missió i visió
 
-[1:09–1:52] Els objectius són sis: muntanya segura i accessible, formació en seguretat, orientació i meteorologia, sortides sempre dirigides per un tècnic, com diu la Llei 3/2008 de les professions de l'esport, respecte pel medi, apropar la muntanya a tothom i fer els socis autònoms. La missió és treure la gent de la zona de confort en llocs poc turístics, però amb seguretat. I la visió: en cinc anys, ser el club de referència de la media muntanya al Berguedà, amb uns 150 socis, afiliats a la FEEC i amb secció de raquetes de neu.
+[1:08–1:50] El club té sis objectius: fer muntanya segura, formar els socis, sortir sempre amb un tècnic, respectar el medi natural, apropar la muntanya a tothom i fer que cada soci guanyi autonomia. La missió és treure la gent de la zona de confort, en llocs poc turístics i amb seguretat. I la visió, a cinc anys, és ser el club de referència de la media muntanya al Berguedà, amb uns 150 socis. La base legal és la Llei 3/2008, de les professions de l'esport, que demana titulació i assegurança.
 
 ## Diapositiva 4 · Acta fundacional
 
-[1:52–2:28] L'acta fundacional es signa a Berga el 12 de desembre de 2026. La llei demana un mínim de tres persones físiques, i per això som tres fundadors. A l'acta acordem constituir un club esportiu de règim general i sense ànim de lucre, fixem la seu i les modalitats, aprovem els estatuts, nomenem la Junta Directiva per quatre anys, amb mi de president, i fixem les quotes: 20 euros d'inscripció i 40 a l'any, o 25 per als joves.
+[1:50–2:30] L'acta fundacional se signa a Berga el 12 de desembre de 2026. El Decret 58/2010, a l'article 8, demana un mínim de tres persones. Per això, a més de mi, hi ha dos socis fundadors ficticis: la Laia, secretària, i el Pol, tresorer. Jo soc el president. A l'acta acordem constituir el club, sense ànim de lucre, aprovem els estatuts, nomenem la primera Junta Directiva per quatre anys i fixem les quotes: 20 euros d'inscripció i 40 a l'any. Al final, signem tots tres.
 
 ## Diapositiva 5 · Estatuts i normes
 
-[2:28–3:06] Els estatuts tenen vint articles en sis títols, seguint el Decret 58/2010 de les entitats esportives de Catalunya: disposicions generals, socis, òrgans de govern, règim econòmic, règim disciplinari i dissolució. L'Assemblea General és l'òrgan sobirà i es reuneix com a mínim un cop l'any. La Junta s'escull per sufragi lliure, directe i secret, amb paritat. Les normes de funcionament són pràctiques: màxim dotze persones per tècnic, llicència FEEC o assegurança d'un dia, autorització per als menors, i cap residu a la muntanya.
+[2:30–3:18] Els estatuts tenen vint articles. Primer defineixen el nom, la finalitat i el domicili. Després, els drets i deures dels socis. Hi ha dos òrgans principals: l'Assemblea General, que és l'òrgan suprem, i la Junta Directiva, que gestiona el club. El finançament ve de quotes, activitats i subvencions. També hi ha un règim disciplinari i, si el club es dissol, el patrimoni va a una altra entitat esportiva de la comarca. Les normes internes fixen un màxim de dotze persones per tècnic, assegurança obligatòria i cap residu a la muntanya. Tot segueix els articles 9, 10 i 11 del Decret 58/2010.
 
 ## Diapositiva 6 · Inscripció al Registre
 
-[3:06–3:52] Per existir legalment, el club s'ha d'inscriure al Registre d'Entitats Esportives, regulat pel Decret 34/2010. Hem triat el règim general perquè no limita el nombre de socis i ens permet tenir Junta Directiva. Els passos són: triar la denominació, amb "Club Esportiu" i un element diferenciador; fer l'assemblea fundacional; preparar l'acta, els estatuts, la relació de la Junta i els DNI; fer la sol·licitud telemàtica a Tràmits gencat, el tràmit 21441, amb certificat digital i la taxa; esperar la resolució; demanar el NIF amb el model 036, i finalment obrir compte, contractar l'assegurança i afiliar-nos a la FEEC.
+[3:18–4:02] Ara cal inscriure el club al Registre d'Entitats Esportives de la Generalitat, regulat pel Decret 34/2010. Primer triem un nom que no estigui repetit. Després preparem la documentació: l'acta, els estatuts, la llista de socis fundadors, la relació de la Junta i els DNI. La sol·licitud es fa per internet, amb certificat digital, i el Registre té tres mesos per resoldre. Amb la inscripció, el club obté el reconeixement legal i pot acreditar la seva personalitat jurídica davant de tercers. Llavors ja podem demanar el NIF, contractar l'assegurança i afiliar-nos a la FEEC.
 
-## Diapositiva 7 · Pàgina web
+## Diapositiva 7 · Marc legislatiu
 
-[3:52–4:31] (Aquí pots canviar a la web en directe i fer scroll.) Finalment, la pàgina web. És una web d'una sola pàgina, adaptada a mòbil i publicada a GitHub Pages. A l'inici expliquem qui som; a "El club" hi ha la història, el mapa, els objectius, la missió i la visió; a "Activitats", les sis sortides de la temporada 2027, com la Gallina Pelada o les raquetes als Rasos de Peguera; a "Fes-te soci", les quotes; a "Documents", l'acta, els estatuts i les normes; a "Registre", els passos de la inscripció, i al final, un formulari de contacte.
+[4:02–4:23] En resum, el marc legal és aquest: la Constitució i la Llei de l'esport com a base; el Decret 58/2010 per a l'acta i els estatuts, i el Decret 34/2010 per al Registre. Tots els documents es poden consultar a la web del club.
 
 ## Diapositiva 8 · Tancament
 
-[4:31–4:50] En resum, el Club Esportiu Cims del Berguedà vol oferir muntanya segura, a prop de casa i lluny de les multituds, amb sis valors: seguretat, professionalitat, confiança, autonomia, respecte pel medi i bon tracte amb tothom. Moltes gràcies per escoltar-me!
-
+[4:23–4:42] Amb tot això, el Club Esportiu Cims del Berguedà ja estaria a punt per començar la temporada 2027, amb una idea molt clara: muntanya segura, a prop de casa i lluny de les multituds. Moltes gràcies per escoltar-me!

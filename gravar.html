@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ca"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gravadora del vídeo · Club Esportiu Cims del Berguedà</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--pine:#1f3b2d;--pine-2:#2c5340;--sun:#d9822b;--snow:#f6f4ef;--paper:#fffdf8;--ink:#1d1d1b;--muted:#5d5a54;--line:#e3ddd2;--red:#b3261e}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--snow);color:var(--ink);line-height:1.55}
+.wrap{max-width:1240px;margin:0 auto;padding:18px 20px 50px}
+h1{font-family:Fraunces,Georgia,serif;color:var(--pine);font-size:1.5rem}
+.head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.head a{color:var(--pine-2);font-size:.9rem}
+.dots{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;margin-bottom:14px}
+.dots button{background:#e4e9e2;color:var(--pine);border-radius:10px;padding:7px 4px;font-size:.85rem;line-height:1.25;border:2px solid transparent}
+.dots button small{display:block;font-weight:500}
+.dots button.ok{background:var(--pine-2);color:#fff}.dots button.cur{border-color:var(--sun)}
+.main{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.main img{width:100%;border-radius:12px;border:1px solid var(--line);display:block}
+.txt{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px 22px;font-size:1.4rem;line-height:1.6}
+mark{background:linear-gradient(transparent 58%,#f6d3ad 58%);color:inherit}
+button{font:inherit;font-weight:600;border:0;border-radius:999px;padding:11px 20px;cursor:pointer;background:var(--pine);color:#fff}
+button.g{background:transparent;border:1.5px solid var(--pine);color:var(--pine)}
+button:disabled{opacity:.35;cursor:default}
+button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+#rec{background:var(--red);font-size:1.1rem;padding:14px 28px}
+#rec.on{animation:p 1.2s infinite}@keyframes p{50%{box-shadow:0 0 0 8px rgba(179,38,30,.2)}}
+@media (prefers-reduced-motion:reduce){#rec.on{animation:none}}
+.ctl{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:14px 0 8px}
+.lvl{height:8px;background:var(--line);border-radius:8px;overflow:hidden}.lvl i{display:block;height:100%;width:0;background:var(--sun)}
+.hint{font-size:.9rem;color:var(--muted);margin-top:8px}
+.end{margin-top:24px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.end h2{font-family:Fraunces,serif;color:var(--pine);font-size:1.25rem;margin-bottom:6px}
+#msg{margin-top:10px;font-weight:600;color:var(--pine-2)}#msg.err{color:var(--red)}
+video{width:100%;max-width:640px;border-radius:12px;margin-top:14px;display:block}
+a.dl{display:inline-block;margin-top:12px;background:var(--sun);color:#1d1d1b;font-weight:600;border-radius:999px;padding:12px 22px;text-decoration:none}
+@media (max-width:820px){.main{grid-template-columns:1fr}.dots{grid-template-columns:repeat(4,1fr)}.txt{font-size:1.25rem}}
+</style></head><body><div class="wrap">
+<div class="head"><h1>Grava el vídeo, diapositiva a diapositiva</h1><a href="guio.html">Guió complet amb cronòmetre</a></div>
+<div class="dots" id="dots"></div>
+<div class="main">
+ <div><img id="img" alt="">
+  <div class="ctl"><button id="rec">● Gravar</button><button class="g" id="play">▶ Escoltar</button><button class="g" id="prev" aria-label="Diapositiva anterior">←</button><button class="g" id="next" aria-label="Diapositiva següent">→</button></div>
+  <div class="lvl" aria-hidden="true"><i id="lvl"></i></div>
+  <p class="hint" id="hint"></p></div>
+ <div class="txt" id="txt"></div>
+</div>
+<section class="end"><h2>Crear el vídeo</h2>
+ <p id="sum"></p>
+ <div class="ctl"><button id="make">Crear el vídeo</button><button class="g" id="wipe">Esborrar totes les gravacions</button></div>
+ <p class="hint">La creació dura el mateix que el vídeo (uns 4-5 minuts). Deixa aquesta pestanya oberta i a la vista fins que acabi. Les gravacions es queden al teu navegador, no es pugen enlloc.</p>
+ <p id="msg" role="status"></p><div id="out"></div></section>
+</div>
+<script>
+const S=[{"t": "Portada", "p": "Presentació del treball", "h": "Hola, soc l'Izan Pimentel, estudiant de tècnic esportiu en media muntanya a l'Institut de l'Esport de Barcelona. Aquest és el meu treball final d'Organització i Legislació Esportiva: la creació del <mark>Club Esportiu Cims del Berguedà</mark>, un club de muntanya amb seu a Berga. El club és <mark>fictici</mark>, però segueix la <mark>normativa real</mark>.", "d": 25}, {"t": "Context històric i ubicació", "p": "Punt 1 · a, b i e", "h": "L'excursionisme català neix l'any <mark>1876</mark>, i des de llavors els clubs de muntanya formen part de la vida associativa del país. La idea d'aquest club surt de les meves sortides a la <mark>serra d'Ensija</mark> i al <mark>Catllaràs</mark>. La seu és al carrer del Roser, a <mark>Berga</mark>, i sortim per l'Ensija, el Pedraforca, el Catllaràs, els Rasos de Peguera i el Cadí-Moixeró. Com a base legal, l'article <mark>43.3 de la Constitució</mark> demana als poders públics que fomentin l'esport, i a Catalunya ho regula el Text únic de la <mark>Llei de l'esport</mark>, del 2000.", "d": 43}, {"t": "Objectius, missió i visió", "p": "Punt 1 · c, d i e", "h": "El club té <mark>sis objectius</mark>: fer muntanya segura, formar els socis, sortir sempre amb un tècnic, respectar el medi natural, apropar la muntanya a tothom i fer que cada soci guanyi autonomia. La <mark>missió</mark> és treure la gent de la zona de confort, en llocs poc turístics i amb seguretat. I la <mark>visió</mark>, a cinc anys, és ser el club de referència de la media muntanya al Berguedà, amb uns <mark>150 socis</mark>. La base legal és la <mark>Llei 3/2008</mark>, de les professions de l'esport, que demana titulació i assegurança.", "d": 42}, {"t": "Acta fundacional", "p": "Punt 2", "h": "L'acta fundacional se signa a Berga el <mark>12 de desembre de 2026</mark>. El <mark>Decret 58/2010</mark>, a l'article 8, demana un mínim de <mark>tres persones</mark>. Per això, a més de mi, hi ha dos socis fundadors ficticis: la Laia, secretària, i el Pol, tresorer. Jo soc el president. A l'acta acordem <mark>constituir el club</mark>, sense ànim de lucre, <mark>aprovem els estatuts</mark>, nomenem la primera <mark>Junta Directiva</mark> per quatre anys i fixem les quotes: 20 euros d'inscripció i 40 a l'any. Al final, signem tots tres.", "d": 40}, {"t": "Estatuts i normes", "p": "Punt 3", "h": "Els estatuts tenen <mark>vint articles</mark>. Primer defineixen el nom, la finalitat i el domicili. Després, els <mark>drets i deures</mark> dels socis. Hi ha dos òrgans principals: l'<mark>Assemblea General</mark>, que és l'òrgan suprem, i la <mark>Junta Directiva</mark>, que gestiona el club. El <mark>finançament</mark> ve de quotes, activitats i subvencions. També hi ha un <mark>règim disciplinari</mark> i, si el club es <mark>dissol</mark>, el patrimoni va a una altra entitat esportiva de la comarca. Les normes internes fixen un màxim de <mark>dotze persones</mark> per tècnic, assegurança obligatòria i cap residu a la muntanya. Tot segueix els articles 9, 10 i 11 del <mark>Decret 58/2010</mark>.", "d": 48}, {"t": "Inscripció al Registre", "p": "Punt 4", "h": "Ara cal inscriure el club al <mark>Registre d'Entitats Esportives</mark> de la Generalitat, regulat pel <mark>Decret 34/2010</mark>. Primer triem un nom que no estigui repetit. Després preparem la documentació: l'<mark>acta</mark>, els <mark>estatuts</mark>, la <mark>llista de socis</mark> fundadors, la relació de la Junta i els DNI. La sol·licitud es fa per internet, amb certificat digital, i el Registre té <mark>tres mesos</mark> per resoldre. Amb la inscripció, el club obté el <mark>reconeixement legal</mark> i pot acreditar la seva <mark>personalitat jurídica</mark> davant de tercers. Llavors ja podem demanar el NIF, contractar l'assegurança i afiliar-nos a la <mark>FEEC</mark>.", "d": 44}, {"t": "Marc legislatiu", "p": "Referència legislativa", "h": "En resum, el marc legal és aquest: la <mark>Constitució</mark> i la <mark>Llei de l'esport</mark> com a base; el <mark>Decret 58/2010</mark> per a l'acta i els estatuts, i el <mark>Decret 34/2010</mark> per al Registre. Tots els documents es poden consultar a la <mark>web del club</mark>.", "d": 21}, {"t": "Tancament", "p": "Conclusió", "h": "Amb tot això, el Club Esportiu Cims del Berguedà ja estaria a punt per començar la temporada 2027, amb una idea molt clara: <mark>muntanya segura</mark>, a prop de casa i lluny de les multituds. <mark>Moltes gràcies</mark> per escoltar-me!", "d": 19}];
+const $=i=>document.getElementById(i),N=S.length;
+let cur=0,takes=Array(N).fill(null),mr=null,stream=null,ac=null,busy=false,player=null,t0=0,tick=0,wantWipe=false;
+const fmt=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+const AC=()=>{ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();return ac;};
+// còpia de seguretat al navegador
+const db=new Promise(r=>{try{const q=indexedDB.open('cims-gravacio',1);q.onupgradeneeded=()=>q.result.createObjectStore('t');q.onsuccess=()=>r(q.result);q.onerror=()=>r(null);}catch(e){r(null);}});
+async function save(i){const d=await db;if(!d)return;try{const s=d.transaction('t','readwrite').objectStore('t');takes[i]?s.put({buf:takes[i].buf,type:takes[i].type,dur:takes[i].dur},i):s.delete(i);}catch(e){}}
+async function load(){const d=await db;if(!d)return;for(let i=0;i<N;i++)await new Promise(r=>{const q=d.transaction('t').objectStore('t').get(i);q.onsuccess=()=>{if(q.result)takes[i]=q.result;r();};q.onerror=r;});draw();}
+function msg(t,e){$('msg').textContent=t;$('msg').className=e?'err':'';}
+function draw(){
+ $('dots').innerHTML='';S.forEach((s,i)=>{const b=document.createElement('button');b.className=(takes[i]?'ok ':'')+(i===cur?'cur':'');b.innerHTML=(i+1)+'<small>'+(takes[i]?'✓ '+fmt(takes[i].dur):'~'+fmt(s.d))+'</small>';b.setAttribute('aria-label','Diapositiva '+(i+1)+': '+s.t);b.disabled=busy||!!mr;b.onclick=()=>go(i);$('dots').append(b);});
+ $('img').src='img/guio/d-'+(cur+1)+'.jpg';$('img').alt='Diapositiva '+(cur+1)+': '+S[cur].t;$('txt').innerHTML=S[cur].h;
+ $('rec').textContent=mr?'■ Parar':takes[cur]?'● Repetir':'● Gravar';$('rec').classList.toggle('on',!!mr);$('rec').disabled=busy;
+ $('play').disabled=!takes[cur]||!!mr||busy;$('prev').disabled=cur===0||!!mr||busy;$('next').disabled=cur===N-1||!!mr||busy;
+ const n=takes.filter(Boolean).length,T=takes.reduce((a,t)=>a+(t?t.dur+.6:0),0);
+ $('sum').textContent=n<N?`Tens ${n} de ${N} diapositives gravades (${fmt(T)}). Falten: ${takes.map((t,i)=>t?0:i+1).filter(Boolean).join(', ')}.`:`Tot gravat: ${fmt(T)}. `+(T<240?'Queda per sota dels 4 minuts: parla més a poc a poc en alguna diapositiva.':T>300?'Passa dels 5 minuts: repeteix alguna diapositiva més de pressa.':'Entra en els 4-5 minuts que es demanen.');
+ $('make').disabled=n<N||!!mr||busy;$('wipe').disabled=!n||!!mr||busy;
+ if(!mr)$('hint').textContent=takes[cur]?'Escolta-la. Si no t\'agrada, repeteix-la: només se substitueix aquesta.':'Prem «Gravar», llegeix el text en veu alta i prem «Parar».';
+}
+function go(i){if(player){player.stop();player=null;}cur=i;draw();}
+async function decode(i){return AC().decodeAudioData(takes[i].buf.slice(0));}
+async function rec(){
+ if(mr){mr.stop();return;}
+ msg('');if(player){player.stop();player=null;}
+ try{stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:true,autoGainControl:true}});}
+ catch(e){msg('No puc fer servir el micròfon. Dona-hi permís a la icona del candau, al costat de l\'adreça, i torna-ho a provar.',1);return;}
+ const i=cur,ch=[],m=new MediaRecorder(stream);mr=m;
+ const an=AC().createAnalyser(),src=ac.createMediaStreamSource(stream),buf=new Uint8Array(an.fftSize);src.connect(an);
+ t0=performance.now();
+ tick=setInterval(()=>{an.getByteTimeDomainData(buf);let p=0;for(const v of buf)p=Math.max(p,Math.abs(v-128));$('lvl').style.width=Math.min(100,p/1.28*1.4)+'%';$('hint').textContent=`Gravant… ${fmt((performance.now()-t0)/1000)} (previst ${fmt(S[i].d)})`;},80);
+ m.ondataavailable=e=>e.data.size&&ch.push(e.data);
+ m.onstop=async()=>{clearInterval(tick);$('lvl').style.width=0;src.disconnect();stream.getTracks().forEach(t=>t.stop());
+  const old=takes[i],b=new Blob(ch,{type:m.mimeType});
+  try{takes[i]={buf:await b.arrayBuffer(),type:b.type,dur:0};takes[i].dur=(await decode(i)).duration;save(i);}
+  catch(e){takes[i]=old;msg('Aquesta gravació no ha sortit bé. Torna-la a fer.',1);}
+  mr=null;draw();};
+ m.start();draw();
+}
+async function play(){if(player){player.stop();player=null;return;}const b=await decode(cur);const s=ac.createBufferSource();s.buffer=b;s.connect(ac.destination);s.onended=()=>{if(player===s)player=null;};player=s;s.start();}
+async function make(){
+ if(player){player.stop();player=null;}
+ const cv=document.createElement('canvas');cv.width=1920;cv.height=1080;
+ if(!cv.captureStream||!window.MediaRecorder){msg('Aquest navegador no pot crear el vídeo. Obre la pàgina amb Chrome a l\'ordinador.',1);return;}
+ busy=true;$('out').innerHTML='';draw();msg('Preparant…');
+ try{
+  AC();const imgs=await Promise.all(S.map((_,i)=>new Promise((r,j)=>{const m=new Image();m.onload=()=>r(m);m.onerror=j;m.src='img/guio/d-'+(i+1)+'.jpg';})));
+  const bufs=[];for(let i=0;i<N;i++)bufs.push(await decode(i));
+  const x=cv.getContext('2d',{alpha:false});x.drawImage(imgs[0],0,0,1920,1080);
+  const dest=ac.createMediaStreamDestination(),vs=cv.captureStream(15);
+  const type=['video/mp4;codecs=avc1.640028,mp4a.40.2','video/mp4;codecs=avc1.42E028,mp4a.40.2','video/mp4','video/webm;codecs=vp9,opus','video/webm;codecs=vp8,opus','video/webm'].find(t=>MediaRecorder.isTypeSupported(t));
+  const r=new MediaRecorder(new MediaStream([...vs.getVideoTracks(),...dest.stream.getAudioTracks()]),{mimeType:type,videoBitsPerSecond:4e6,audioBitsPerSecond:128000}),ch=[];
+  r.ondataavailable=e=>e.data.size&&ch.push(e.data);
+  const done=new Promise((ok,ko)=>{r.onstop=ok;r.onerror=ko;});
+  r.start(1000);
+  let t=ac.currentTime+.4;const st=[],s0=t;
+  bufs.forEach(b=>{st.push(t);const s=ac.createBufferSource();s.buffer=b;s.connect(dest);s.start(t+.3);t+=b.duration+.6;});
+  const end=t+.6;
+  await new Promise(ok=>{const h=setInterval(()=>{const n=ac.currentTime;let k=0;st.forEach((a,i)=>{if(n>=a)k=i;});x.globalAlpha=1;x.drawImage(imgs[k],0,0,1920,1080);
+   if(k&&n-st[k]<.35){x.globalAlpha=1-(n-st[k])/.35;x.drawImage(imgs[k-1],0,0,1920,1080);}
+   msg(`Creant el vídeo… ${fmt(Math.max(0,n-s0))} de ${fmt(end-s0)}. No tanquis aquesta pestanya.`);
+   if(n>=end){clearInterval(h);ok();}},66);});
+  r.stop();await done;
+  const b=new Blob(ch,{type:type.split(';')[0]}),u=URL.createObjectURL(b),ext=type.includes('mp4')?'mp4':'webm';
+  const v=document.createElement('video');v.controls=true;v.src=u;const a=document.createElement('a');a.className='dl';a.href=u;a.download='Club Esportiu Cims del Bergueda.'+ext;a.textContent='Baixar el vídeo (.'+ext+')';
+  $('out').append(v,a);msg('Vídeo creat. Mira\'l, baixa\'l i puja\'l a YouTube com a «Ocult» amb el compte @ieb.cat.');
+ }catch(e){console.error(e);msg('No s\'ha pogut crear el vídeo. Les gravacions no s\'han perdut: torna-ho a provar amb Chrome a l\'ordinador.',1);}
+ busy=false;draw();
+}
+$('rec').onclick=rec;$('play').onclick=play;$('prev').onclick=()=>go(cur-1);$('next').onclick=()=>go(cur+1);$('make').onclick=make;
+$('wipe').onclick=()=>{if(!wantWipe){wantWipe=true;$('wipe').textContent='Segur? Prem un altre cop per esborrar';setTimeout(()=>{wantWipe=false;$('wipe').textContent='Esborrar totes les gravacions';},4000);return;}takes=Array(N).fill(null);for(let i=0;i<N;i++)save(i);wantWipe=false;$('wipe').textContent='Esborrar totes les gravacions';go(0);};
+addEventListener('beforeunload',e=>{if(mr||busy)e.preventDefault();});
+draw();load();
+</script></body></html>

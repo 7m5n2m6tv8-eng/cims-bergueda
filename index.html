@@ -12,7 +12,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='19' fill='%231f3b2d'/%3E%3Cpath d='M6 29 L16 14 L21 21 L25 16 L34 29 Z' fill='%23f6f4ef'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
   --pine:#1f3b2d; --pine-2:#2c5340; --rock:#6b6257; --snow:#f6f4ef; --paper:#fffdf8;
@@ -91,6 +91,9 @@ details[open] summary::after{content:"–"}
 .doc th{background:#eef2ea}
 .note{font-size:.85rem;color:var(--rock);font-style:italic}
 
+.firmes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:18px 0 6px;text-align:center;font-size:.9em}
+.firmes span{display:block;font-family:Caveat,cursive;font-size:2em;line-height:1.3;color:#24407a;border-bottom:1px solid #b9b2a5;margin-bottom:6px}
+.llei{background:#eef2ea;border-left:4px solid #d9822b;border-radius:8px;padding:12px 16px;font-size:.92em;margin:16px 0}
 /* steps */
 .steps{counter-reset:s;display:grid;gap:14px}
 .steps li{list-style:none;counter-increment:s;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 20px 18px 66px;position:relative}
@@ -121,6 +124,7 @@ footer a{color:#fff}
   .menu-btn{display:block}
 }
 @media (max-width:560px){.g2,.g3,.g4{grid-template-columns:1fr}section{padding:64px 0}}
+.doc.card{padding:26px;overflow-x:auto}
 </style>
 </head>
 <body>
@@ -206,6 +210,7 @@ footer a{color:#fff}
       <div class="card" style="background:#f8e7d4;border:0"><h3>Visió</h3><p style="color:#5a3c1d">Ser, en cinc anys, el club de referència de la media muntanya al Berguedà: uns 150 socis, afiliats a la FEEC, amb secció de raquetes de neu i, en el futur, de barranquisme.</p></div>
     </div>
     <p style="margin-top:20px;color:var(--muted)"><strong>Valors:</strong> seguretat · professionalitat · confiança · autonomia · respecte pel medi · bon tracte amb tothom</p>
+    <p class="llei"><strong>Referència legislativa.</strong> Constitució Espanyola, art. 43.3 (foment de l'esport) · Decret legislatiu 1/2000, arts. 2 i 3 (objectius i principis de la política esportiva) i art. 5 (concepte de club esportiu) · Llei 3/2008, arts. 4, 8 i 11 (titulació, registre i assegurança dels professionals de l'esport).</p>
   </div>
 </section>
 
@@ -267,7 +272,9 @@ footer a{color:#fff}
           <li><strong>Fixar</strong> la quota d'inscripció en 20 € i la quota anual en 40 € (25 € per a menors de 25 anys).</li>
         </ol>
         <p>I, perquè així consti, signen aquesta acta totes les persones fundadores.</p>
-        <p class="note">Dades d'identitat simulades per a un treball acadèmic.</p>
+        <div class="firmes"><div><span>Izan Pimentel</span>Izan Pimentel Pérez<br><small>President</small></div><div><span>Laia Serra V.</span>Laia Serra Vilanova<br><small>Secretària</small></div><div><span>Pol Casals</span>Pol Casals Riu<br><small>Tresorer</small></div></div>
+        <p class="llei"><strong>Referència legislativa.</strong> Decret 58/2010, art. 8: mínim de tres persones físiques (8.1), contingut de l'acta (8.2) i acreditació de la identitat (8.3) · Decret legislatiu 1/2000, art. 6.1 (constància escrita de la voluntat de constituir el club).</p>
+        <p class="note">Dades d'identitat i signatures simulades per a un treball acadèmic.</p>
       </div>
     </details>
 
@@ -279,8 +286,8 @@ footer a{color:#fff}
         <p><strong>Art. 2. Règim jurídic.</strong> Es regeix pel Decret legislatiu 1/2000, el Decret 58/2010 (modificat pel Decret 55/2012), aquests estatuts i el reglament de règim intern. La seva estructura és democràtica.</p>
         <p><strong>Art. 3. Modalitats.</strong> Principal: excursionisme. Secundàries: raquetes de neu i curses de muntanya. L'Assemblea pot crear noves seccions.</p>
         <p><strong>Art. 4. Domicili.</strong> Carrer del Roser, 12, 08600 Berga. El canvi l'acorda l'Assemblea i es comunica al Registre.</p>
-        <p><strong>Art. 5. Àmbit i durada.</strong> Catalunya, per temps indefinit.</p>
-        <p><strong>Art. 6. Activitats.</strong> Sortides, travessies, cursos de formació, conservació del medi, xerrades i activitats per a joves i famílies.</p>
+        <p><strong>Art. 5. Àmbit i durada.</strong> Catalunya, per temps indefinit. L'activitat comença el dia de la inscripció al Registre.</p>
+        <p><strong>Art. 6. Activitats.</strong> Sortides, travessies, cursos de formació, conservació del medi, xerrades i activitats per a joves i famílies. Els voluntaris hi participen segons un pla anual que aprova la Junta, amb tasques definides i assegurança.</p>
         <h4>Títol II. Els socis</h4>
         <p><strong>Art. 7. Tipus.</strong> De ple dret (majors d'edat, amb vot), infantils i juvenils (amb autorització familiar) i col·laboradors.</p>
         <p><strong>Art. 8. Admissió.</strong> Sol·licitud per escrit, pagament de la quota i acceptació dels estatuts. Resol la Junta Directiva.</p>
@@ -290,7 +297,7 @@ footer a{color:#fff}
         <h4>Títol III. Òrgans de govern</h4>
         <p><strong>Art. 12. Òrgans.</strong> Assemblea General, Junta Directiva i president.</p>
         <p><strong>Art. 13. Assemblea General.</strong> Òrgan sobirà. L'ordinària es reuneix com a mínim un cop l'any, dins dels sis mesos següents al tancament de l'exercici, i aprova memòria, comptes, pla d'activitats, pressupost i quotes. L'extraordinària tracta eleccions, modificació d'estatuts, vot de censura, seccions i dissolució. Es convoca per escrit, per acord de la Junta o a petició del 15% dels socis. Els acords es prenen per majoria simple, excepte la modificació d'estatuts i la dissolució (dues terceres parts).</p>
-        <p><strong>Art. 14. Junta Directiva.</strong> President, secretari, tresorer i fins a quatre vocals, amb composició equilibrada entre dones i homes. Elecció per sufragi lliure, directe, igual, presencial i secret. Mandat de quatre anys. Càrrecs no remunerats. Vot de censura: el demana el 15% dels socis i s'aprova per dues terceres parts.</p>
+        <p><strong>Art. 14. Junta Directiva.</strong> President, secretari, tresorer i fins a quatre vocals, amb composició equilibrada entre dones i homes. Elecció per sufragi lliure, directe, igual, presencial i secret. Mandat de quatre anys, amb possibilitat de reelecció. Càrrecs no remunerats. Vot de censura: el demana el 15% dels socis i s'aprova per dues terceres parts.</p>
         <p><strong>Art. 15. Càrrecs.</strong> El president representa el club; el secretari porta els llibres d'actes i de socis; el tresorer porta la comptabilitat.</p>
         <h4>Títol IV. Règim econòmic</h4>
         <p><strong>Art. 16. Recursos.</strong> Quotes, activitats, subvencions, patrocini, mecenatge i donacions. Els beneficis es destinen als objectius del club.</p>
@@ -300,6 +307,7 @@ footer a{color:#fff}
         <h4>Títol VI. Modificació i dissolució</h4>
         <p><strong>Art. 19.</strong> Els estatuts es modifiquen en Assemblea extraordinària i el canvi s'inscriu al Registre.</p>
         <p><strong>Art. 20.</strong> En cas de dissolució, el patrimoni es destina a una entitat esportiva sense ànim de lucre del Berguedà.</p>
+        <p class="llei"><strong>Referència legislativa.</strong> Decret 58/2010, art. 9 (règim econòmic), art. 10 (contingut mínim dels estatuts) i art. 11, modificat pel Decret 55/2012 (assemblea, elecció de la junta, mandat de 4 a 8 anys i vot de censura) · Decret legislatiu 1/2000, arts. 6 i 7 (organització democràtica i aprovació dels estatuts).</p>
       </div>
     </details>
 
@@ -316,6 +324,7 @@ footer a{color:#fff}
           <li><strong>Medi natural:</strong> cap residu, no sortir dels camins, respectar fauna, flora i espais protegits.</li>
           <li><strong>Conducta:</strong> respecte per tothom. Qualsevol conducta violenta, racista o discriminatòria és una infracció molt greu.</li>
         </ol>
+        <p class="llei"><strong>Referència legislativa.</strong> Decret 58/2010, art. 10.1.f (drets, deures i règim disciplinari) · Llei 3/2008, arts. 4 i 11 (titulació i assegurança) · Decret legislatiu 1/2000, art. 3 (pràctica esportiva lliure de violència).</p>
       </div>
     </details>
 
@@ -323,7 +332,7 @@ footer a{color:#fff}
     <div class="grid g3">
       <a class="card dl" href="docs/treball-cims-bergueda.pdf" download><span class="ic">PDF</span><span><strong>Treball complet</strong><small>Introducció, acta, estatuts, registre i web</small></span></a>
       <a class="card dl" href="docs/presentacio-cims-bergueda.pdf"><span class="ic o">PDF</span><span><strong>Presentació</strong><small>8 diapositives per al vídeo</small></span></a>
-      <a class="card dl" href="guio.html"><span class="ic">▶</span><span><strong>Guió visual del vídeo</strong><small>Diapositives, text i cronòmetre · màx. 5 min</small></span></a>
+      <a class="card dl" href="guio.html"><span class="ic">▶</span><span><strong>Guió visual del vídeo</strong><small>Diapositives, text i gravadora · 4-5 min</small></span></a>
     </div>
 
     <h3 style="margin:40px 0 16px;font-size:1.4rem">Junta Directiva</h3>
@@ -340,16 +349,25 @@ footer a{color:#fff}
   <div class="wrap">
     <span class="eyebrow">Com ens hem constituït</span>
     <h2>Inscripció al Registre d'Entitats Esportives</h2>
-    <p class="lead">Club esportiu de règim general, inscrit al Registre d'Entitats Esportives de la Generalitat de Catalunya (Decret 34/2010). Núm. de registre: <em>pendent</em>.</p>
+    <p class="lead">Club esportiu de règim general, en tràmit d'inscripció al Registre d'Entitats Esportives de la Generalitat de Catalunya (Decret 34/2010). Núm. de registre: <em>pendent</em>.</p>
     <ol class="steps">
       <li><strong>Denominació.</strong> "Club Esportiu" + element diferenciador ("Cims") + territori. Sense coincidències amb altres entitats.</li>
       <li><strong>Assemblea fundacional.</strong> Tres socis fundadors signen l'acta i els estatuts.</li>
-      <li><strong>Documentació.</strong> Acta, estatuts signats, relació de la Junta Directiva i DNI de les persones fundadores.</li>
+      <li><strong>Documentació.</strong> Acta, estatuts signats, llista de socis fundadors, relació de la Junta Directiva i DNI de les persones fundadores.</li>
       <li><strong>Sol·licitud telemàtica</strong> a Tràmits gencat (tràmit 21441) amb certificat digital i pagament de la taxa.</li>
       <li><strong>Resolució</strong> del Registre: número d'inscripció i estatuts diligenciats.</li>
       <li><strong>NIF</strong> a l'Agència Tributària (model 036).</li>
       <li><strong>Posada en marxa:</strong> compte bancari, assegurança de responsabilitat civil, afiliació a la FEEC i llibres oficials.</li>
     </ol>
+    <div class="grid g2" style="margin-top:28px">
+      <div class="card doc"><h3>Llista de socis fundadors</h3><table><tr><th>Núm.</th><th>Nom i cognoms</th><th>Tipus de soci</th><th>Data d'alta</th><th>Càrrec</th></tr>
+<tr><td>1</td><td>Izan Pimentel Pérez</td><td>Ple dret</td><td>12/12/2026</td><td>President</td></tr>
+<tr><td>2</td><td>Laia Serra Vilanova</td><td>Ple dret</td><td>12/12/2026</td><td>Secretària</td></tr>
+<tr><td>3</td><td>Pol Casals Riu</td><td>Ple dret</td><td>12/12/2026</td><td>Tresorer</td></tr></table></div>
+      <div class="card doc"><h3>Obtenció de la personalitat jurídica</h3><p>El club es constitueix amb l'acord de les tres persones fundadores, formalitzat a l'acta amb els estatuts. La inscripció al Registre li dona el reconeixement legal (art. 6.3 del Decret 34/2010 i art. 28.1 del Decret legislatiu 1/2000) i permet acreditar-ne la personalitat jurídica davant de tercers. A partir d'aquí pot afiliar-se a la FEEC, demanar ajuts públics i participar en competicions oficials.</p>
+<p>El Registre té tres mesos per resoldre. Si no respon en aquest termini, la sol·licitud es pot entendre estimada (art. 26 del Decret 34/2010).</p></div>
+    </div>
+    <p class="llei"><strong>Referència legislativa.</strong> Decret 34/2010: art. 3 (naturalesa del Registre), art. 6 (efectes de la inscripció), art. 11 (documentació), art. 22 (denominació) i art. 26 (termini de resolució) · Decret legislatiu 1/2000, arts. 27 i 28 (Registre i reconeixement legal).</p>
   </div>
 </section>
 
